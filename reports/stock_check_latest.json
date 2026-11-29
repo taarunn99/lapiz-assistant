@@ -1,26 +1,98 @@
 {
- "generated": "28 Nov 2026 16:16",
+ "generated": "29 Nov 2026 16:30",
  "window_days": 2,
- "checked_sos": 201,
- "lines": 504,
- "clean_sos": 190,
+ "checked_sos": 156,
+ "lines": 419,
+ "clean_sos": 150,
  "bad_sos": [
-  "SO26-08484",
+  "SO26-05382",
+  "SO26-08549",
   "SO26-09014",
   "SO26-09130",
-  "SO26-09228",
   "SOSJ26-00630",
   "SOSJ26-00672"
  ],
  "problems": [
   {
-   "so": "SO26-08484",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "LINEAR SPACER 2MM",
+   "so": "SO26-05382",
+   "customer": "DAR AL SALAM BUILDING MATERIAL TRADING LLC",
+   "item": "Ultracolor Plus 136 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "10",
+   "invoiced": "8",
    "shipped": "0",
-   "why": "invoice LB26-20654 updated"
+   "why": "invoice LB26-13711 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM Dulux Wall Primer Plast 18L",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM DULUX TRADE MATT OFF WHITE 20KG",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "Primer SN A+B 20 KG",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM Dulux Stucco Plast 3.6L",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "Ultracolor Plus 176 ALU bag 5kg (box of 4)",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "4",
+   "shipped": "1",
+   "why": "invoice LB26-20861 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "9\"x1.75\" Cage Refill - Polyester Blue (10mm pile) - Roll Roy",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "9\"x1.75\" Cage Frame - Roll Roy",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "PUTTY SCRAPER; ONE PIECE DESIGN WITH SOFT COVER; #420 STAINLESS STEEL; FINE POLISHED SOFT BLADE 6\"",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated"
   },
   {
    "so": "SO26-09014",
@@ -41,15 +113,6 @@
    "why": "invoice LB26-22402 updated, sales order updated"
   },
   {
-   "so": "SO26-09228",
-   "customer": "TOTO TRADING LLC",
-   "item": "Ultracare HD Cleaner jerrycan 1lt /1.1kg (box of 10)",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "2",
-   "shipped": "0",
-   "why": "invoice LB26-22675 updated, sales order updated"
-  },
-  {
    "so": "SOSJ26-00630",
    "customer": "BLDG CO.-BEST-L.L.C - SOLE PROPRIETORSHIP",
    "item": "Sika Separol RL 225 210L",
@@ -68,6 +131,12 @@
    "why": "invoice LBSJ26-02016 updated, sales order updated"
   }
  ],
- "alerts": [],
- "calls": 728
+ "alerts": [
+  {
+   "so": "SO26-08549",
+   "text": "LB-STOCKSYNC ALERT (LB26-20858 void): sales return create failed: The quantity returned cannot be more than the quantity ordered/shipped.",
+   "when": "2026-10-30"
+  }
+ ],
+ "calls": 522
 }
