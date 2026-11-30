@@ -120530,6 +120530,18 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46009462328",
    "why": "name:FAIL: name on page does not match the invoice's customer"
+  },
+  {
+   "at": "2026-11-30 09:13",
+   "customer": "PURE VISTA TECHNICAL SERVICES",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-11-30-0910-1-Document_261123_085643.pdf",
+   "number": "",
+   "page": "16",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46357778000",
+   "why": "number not readable"
   }
  ],
  "_last_email": "2026-11-29 17:15",
@@ -121961,6 +121973,18 @@
    "held": 0,
    "pages": 70,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46356006072"
+  },
+  {
+   "already": 25,
+   "at": "2026-11-30 09:13",
+   "attached": 0,
+   "by": "sumon",
+   "files": [
+    "2026-11-30-0910-1-Document_261123_085643.pdf"
+   ],
+   "held": 1,
+   "pages": 41,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46357778000"
   }
  ]
 }
