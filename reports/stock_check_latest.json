@@ -1,16 +1,14 @@
 {
- "generated": "29 Nov 2026 16:30",
+ "generated": "30 Nov 2026 18:21",
  "window_days": 2,
- "checked_sos": 156,
- "lines": 419,
- "clean_sos": 150,
+ "checked_sos": 181,
+ "lines": 468,
+ "clean_sos": 174,
  "bad_sos": [
   "SO26-05382",
+  "SO26-06908",
   "SO26-08549",
-  "SO26-09014",
-  "SO26-09130",
-  "SOSJ26-00630",
-  "SOSJ26-00672"
+  "SO26-09228"
  ],
  "problems": [
   {
@@ -23,13 +21,31 @@
    "why": "invoice LB26-13711 updated"
   },
   {
+   "so": "SO26-06908",
+   "customer": "Innovation Systems Group FZE",
+   "item": "Ultrabond Eco P909 2K unit 10kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "16",
+   "shipped": "11",
+   "why": "sales order updated"
+  },
+  {
+   "so": "SO26-06908",
+   "customer": "Innovation Systems Group FZE",
+   "item": "Ultracare HD Cleaner jerrycan 5lt /5.5kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "sales order updated"
+  },
+  {
    "so": "SO26-08549",
    "customer": "EXCLUSIVE SWIMMING POOLS",
    "item": "DM Dulux Wall Primer Plast 18L",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -38,7 +54,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -47,7 +63,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -56,7 +72,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -65,7 +81,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "4",
    "shipped": "1",
-   "why": "invoice LB26-20861 updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -74,7 +90,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "3",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -83,7 +99,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "3",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -92,43 +108,16 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
   },
   {
-   "so": "SO26-09014",
-   "customer": "SPORTS LINE PROJECTS AND TECHNICAL SERVICES EST",
-   "item": "Ultraplan Eco 20 bag 23kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "55",
-   "shipped": "46",
-   "why": "invoice LB26-22092 updated, sales order updated"
-  },
-  {
-   "so": "SO26-09130",
-   "customer": "ADVANCE VICTORY CONTRACTING LLC",
-   "item": "Ultraplan Eco 20 bag 23kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "100",
-   "shipped": "36",
-   "why": "invoice LB26-22402 updated, sales order updated"
-  },
-  {
-   "so": "SOSJ26-00630",
-   "customer": "BLDG CO.-BEST-L.L.C - SOLE PROPRIETORSHIP",
-   "item": "Sika Separol RL 225 210L",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "4",
-   "shipped": "0",
-   "why": "invoice LBSJ26-01901 updated, invoice LBSJ26-01945 updated, invoice LBSJ26-01961 updated"
-  },
-  {
-   "so": "SOSJ26-00672",
+   "so": "SO26-09228",
    "customer": "TOTO TRADING LLC",
-   "item": "Adesilex P7 Grey bag 25kg",
+   "item": "Ultracare HD Cleaner jerrycan 1lt /1.1kg (box of 10)",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "189",
+   "invoiced": "2",
    "shipped": "0",
-   "why": "invoice LBSJ26-02016 updated, sales order updated"
+   "why": "invoice LB26-22675 updated"
   }
  ],
  "alerts": [
@@ -138,5 +127,5 @@
    "when": "2026-10-30"
   }
  ],
- "calls": 522
+ "calls": 571
 }
