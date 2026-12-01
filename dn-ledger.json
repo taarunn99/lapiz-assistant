@@ -107831,6 +107831,66 @@
   "resolved": "2026-11-30 09:28",
   "status": "paid"
  },
+ "LB26-22715": {
+  "customer": "ALEC FITOUT",
+  "date": "2026-11-28",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156214184",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156214188": {
+    "delivered": 9.0,
+    "invoiced": 9.0,
+    "name": "DM DULUX W&C MATT ECO BASE W 16.5L",
+    "sku": "6430484",
+    "unreadable": 0
+   },
+   "2305879000156214189": {
+    "delivered": 24.0,
+    "invoiced": 24.0,
+    "name": "DM Dulux Stucco Plast White\u00a030Kg",
+    "sku": "6458183",
+    "unreadable": 0
+   },
+   "2305879000156214190": {
+    "delivered": 15.0,
+    "invoiced": 15.0,
+    "name": "Levis gold paint 750ml",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000156214194": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "DS EASYCLEAN SILK BASE A 16.5 L",
+    "sku": "5301699",
+    "unreadable": 0
+   },
+   "2305879000156214195": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "DS AMBIANCE MATT BASE A 16.5 L",
+    "sku": "5301795",
+    "unreadable": 0
+   },
+   "2305879000156214196": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "DS EASYCLEAN SILK BASE A 16.5 L",
+    "sku": "5301699",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|11"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "overdue"
+ },
  "LB26-22716": {
   "customer": "UNIDEC TECHNICAL SERVICES LLC",
   "date": "2026-11-28",
@@ -107854,6 +107914,38 @@
   ],
   "org": "719219457",
   "resolved": "2026-11-30 09:28",
+  "status": "paid"
+ },
+ "LB26-22717": {
+  "customer": "ENG. FAISAL",
+  "date": "2026-11-28",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156214322",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156214326": {
+    "delivered": 150.0,
+    "invoiced": 150.0,
+    "name": "Tile Fix Universal-Grey 25kg",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000156214327": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|15"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
   "status": "paid"
  },
  "LB26-22718": {
@@ -107880,6 +107972,31 @@
   "org": "719219457",
   "resolved": "2026-11-30 08:55",
   "status": "paid"
+ },
+ "LB26-22719": {
+  "customer": "ARCO ZEST BUILDING MATERIALS TRADING LLC",
+  "date": "2026-11-28",
+  "first_attached": "2026-12-01 13:33",
+  "invoice_id": "2305879000156214422",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156214426": {
+    "delivered": 30.0,
+    "invoiced": 30.0,
+    "name": "Ritver Marmarino White 25 kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:33",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|17"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:33",
+  "status": "sent"
  },
  "LB26-22720": {
   "customer": "SOOALUX TECHNICAL SERVICES L.L.C",
@@ -108333,6 +108450,52 @@
   "org": "719219457",
   "resolved": "2026-11-30 09:27",
   "status": "paid"
+ },
+ "LB26-22738": {
+  "customer": "DESERT DELIGHT IRRIGATION EQUIPMENT TRADING LLC",
+  "date": "2026-11-28",
+  "first_attached": "2026-12-01 13:33",
+  "invoice_id": "2305879000156345240",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156345244": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Adesilex P7 White bag 25kg",
+    "sku": "2182325",
+    "unreadable": 0
+   },
+   "2305879000156345245": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Adesilex P9 White bag 25kg",
+    "sku": "5125",
+    "unreadable": 0
+   },
+   "2305879000156345246": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Adesilex P9 Grey bag 25kg",
+    "sku": "6125",
+    "unreadable": 0
+   },
+   "2305879000156345247": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:33",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|16"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:33",
+  "status": "sent"
  },
  "LB26-22739": {
   "customer": "PLUS SEVEN CONTRACTING L.L.C",
@@ -108911,6 +109074,56 @@
   "resolved": "2026-11-30 09:25",
   "status": "paid"
  },
+ "LB26-22761": {
+  "customer": "BUILDBRIX BUILDING CONTRACTING L.L.C",
+  "date": "2026-11-28",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156345716",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156345724": {
+    "delivered": 150.0,
+    "invoiced": 150.0,
+    "name": "H40 Icon White 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|13"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "sent"
+ },
+ "LB26-22762": {
+  "customer": "BUILDBRIX BUILDING CONTRACTING L.L.C",
+  "date": "2026-11-28",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156345808",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156345816": {
+    "delivered": 50.0,
+    "invoiced": 50.0,
+    "name": "H40 Icon White 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|14"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "sent"
+ },
  "LB26-22764": {
   "customer": "ARTEMODE TECHNICAL SERVICES",
   "date": "2026-11-28",
@@ -108934,6 +109147,38 @@
   ],
   "org": "719219457",
   "resolved": "2026-11-30 09:25",
+  "status": "sent"
+ },
+ "LB26-22765": {
+  "customer": "SEVEN COLORS BUILDING MATERIALS TRADING L.L.C",
+  "date": "2026-11-28",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156356897",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156356901": {
+    "delivered": 160.0,
+    "invoiced": 160.0,
+    "name": "weberpremix SP-33 (50 Kg)",
+    "sku": "I000000658",
+    "unreadable": 0
+   },
+   "2305879000156356902": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|12"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
   "status": "sent"
  },
  "LB26-22766": {
@@ -109470,6 +109715,213 @@
   "org": "719219457",
   "resolved": "2026-11-30 09:24",
   "status": "paid"
+ },
+ "LB26-22791": {
+  "customer": "LAVISH CRAFTS TECHNICAL SERVICES L.L.C",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156334166",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156334167": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "Kerapoxy Adhesive White unit 10kg",
+    "sku": "2511310",
+    "unreadable": 0
+   },
+   "2305879000156334168": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|10"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "overdue"
+ },
+ "LB26-22793": {
+  "customer": "DMDC CONTRACTING LLC",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156334283",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156334287": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Kerabond T White bag 25kg",
+    "sku": "1225",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|9"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "sent"
+ },
+ "LB26-22800": {
+  "customer": "MODULAR INNOVATIONS LLC",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156334673",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156334677": {
+    "delivered": 3.0,
+    "invoiced": 3.0,
+    "name": "PIR Glue - NAPCO ACS - 610 (13KG/TIN)",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|8"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "sent"
+ },
+ "LB26-22801": {
+  "customer": "MODULAR INNOVATIONS LLC",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156334764",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156334768": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "PIR Glue - NAPCO ACS - 610 (13KG/TIN)",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|6"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "sent"
+ },
+ "LB26-22805": {
+  "customer": "MODULAR INNOVATIONS LLC",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156437048",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156437052": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "PIR Glue - NAPCO ACS - 610 (13KG/TIN)",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|7"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "sent"
+ },
+ "LB26-22806": {
+  "customer": "MODULAR INNOVATIONS LLC",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156437139",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156437143": {
+    "delivered": 0.0,
+    "invoiced": 4.0,
+    "name": "PIR Glue - NAPCO ACS - 610 (13KG/TIN)",
+    "sku": "",
+    "unreadable": 1
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|1,2,3"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "sent"
+ },
+ "LB26-22814": {
+  "customer": "GLOBAL CLASSIC BUILDINGS MATERIAL TRADING - L.L.C - S.P.C",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156459002",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156459003": {
+    "delivered": 44.0,
+    "invoiced": 44.0,
+    "name": "Kerapoxy Adhesive White unit 10kg",
+    "sku": "2511310",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|4"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "overdue"
+ },
+ "LB26-22838": {
+  "customer": "LA SOROGEEKA INTERIORS L.L.C",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 13:32",
+  "invoice_id": "2305879000156459272",
+  "last_reminded": "",
+  "lines": {
+   "2305879000156459276": {
+    "delivered": 100.0,
+    "invoiced": 100.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 13:32",
+    "id": "2026-12-01-1331-1-Document_261201_100328.pdf|5"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-01 13:32",
+  "status": "sent"
  },
  "LBAD26-05469": {
   "customer": "FH FITNESS EQUIPMENT TRADING - L.L.C - O.P.C",
@@ -124691,6 +125143,18 @@
    "held": 1,
    "pages": 1,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46617349024"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-01 13:33",
+   "attached": 15,
+   "by": "sumon",
+   "files": [
+    "2026-12-01-1331-1-Document_261201_100328.pdf"
+   ],
+   "held": 0,
+   "pages": 17,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46617282665"
   }
  ]
 }
