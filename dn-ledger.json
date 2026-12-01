@@ -122314,6 +122314,70 @@
   "resolved": "2026-11-30 17:41",
   "status": "sent"
  },
+ "LBAD26-06639": {
+  "customer": "AL BARQ NATIONAL GENERAL CONTRACTING - SOLE PROPRIETORSHIP L.L.C",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 11:42",
+  "invoice_id": "3540083000059572857",
+  "last_reminded": "",
+  "lines": {
+   "3540083000059572864": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "SikaTop\u00ae-107 Seal AE 25kg (A+B)",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 11:42",
+    "id": "2026-12-01-1141-1-2026-12-01_114122.pdf|2"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-01 11:42",
+  "status": "overdue"
+ },
+ "LBAD26-06640": {
+  "customer": "AL BARQ NATIONAL GENERAL CONTRACTING - SOLE PROPRIETORSHIP L.L.C",
+  "date": "2026-11-30",
+  "first_attached": "2026-12-01 11:42",
+  "invoice_id": "3540083000059572930",
+  "last_reminded": "",
+  "lines": {
+   "3540083000059572937": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "SIKAFLOOR 161-G 28KG A+B",
+    "sku": "",
+    "unreadable": 0
+   },
+   "3540083000059572938": {
+    "delivered": 25.0,
+    "invoiced": 25.0,
+    "name": "Sikadur ADH 2200(AB) 7,5KG",
+    "sku": "",
+    "unreadable": 0
+   },
+   "3540083000059572939": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "Sikafloor 264 SG : RAL 7035",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-01 11:42",
+    "id": "2026-12-01-1141-1-2026-12-01_114122.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-01 11:42",
+  "status": "overdue"
+ },
  "LBAD26-06642": {
   "customer": "MONTOLITE BUILDING MATERIAL TRADING LLC",
   "date": "2026-11-30",
@@ -124591,6 +124655,18 @@
    "held": 1,
    "pages": 38,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46430816202"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-01 11:43",
+   "attached": 2,
+   "by": "Aquib",
+   "files": [
+    "2026-12-01-1141-1-2026-12-01_114122.pdf"
+   ],
+   "held": 0,
+   "pages": 2,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46600509155"
   }
  ]
 }
