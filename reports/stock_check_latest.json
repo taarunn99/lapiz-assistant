@@ -1,24 +1,24 @@
 {
- "generated": "30 Nov 2026 18:21",
+ "generated": "02 Dec 2026 01:54",
  "window_days": 2,
- "checked_sos": 181,
- "lines": 468,
- "clean_sos": 174,
+ "checked_sos": 210,
+ "lines": 481,
+ "clean_sos": 203,
  "bad_sos": [
-  "SO26-05382",
+  "SO26-06686",
   "SO26-06908",
   "SO26-08549",
   "SO26-09228"
  ],
  "problems": [
   {
-   "so": "SO26-05382",
-   "customer": "DAR AL SALAM BUILDING MATERIAL TRADING LLC",
-   "item": "Ultracolor Plus 136 ALU bag 5kg (box of 4)",
+   "so": "SO26-06686",
+   "customer": "HAMMER F I L CONTRACTING L.L.C",
+   "item": "Keraflex Maxi S1 (N) Zero White bag 25kg",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "8",
-   "shipped": "0",
-   "why": "invoice LB26-13711 updated"
+   "invoiced": "20",
+   "shipped": "2",
+   "why": "invoice LB26-16131 updated"
   },
   {
    "so": "SO26-06908",
@@ -45,7 +45,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
+   "why": "invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -54,7 +54,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
+   "why": "invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -63,7 +63,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
+   "why": "invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -72,7 +72,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
+   "why": "invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -81,7 +81,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "4",
    "shipped": "1",
-   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
+   "why": "invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -90,7 +90,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "3",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
+   "why": "invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -99,7 +99,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "3",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
+   "why": "invoice LB26-20945 updated"
   },
   {
    "so": "SO26-08549",
@@ -108,7 +108,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated"
+   "why": "invoice LB26-20945 updated"
   },
   {
    "so": "SO26-09228",
@@ -127,5 +127,5 @@
    "when": "2026-10-30"
   }
  ],
- "calls": 571
+ "calls": 670
 }
