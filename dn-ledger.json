@@ -123188,6 +123188,18 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46430816202",
    "why": "number not readable"
+  },
+  {
+   "at": "2026-12-01 13:32",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-01-1331-1-Document_261201_100255.pdf",
+   "number": "",
+   "page": "1",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46617349024",
+   "why": "number not readable"
   }
  ],
  "_last_email": "2026-11-30 19:15",
@@ -124667,6 +124679,18 @@
    "held": 0,
    "pages": 2,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46600509155"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-01 13:32",
+   "attached": 0,
+   "by": "sumon",
+   "files": [
+    "2026-12-01-1331-1-Document_261201_100255.pdf"
+   ],
+   "held": 1,
+   "pages": 1,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46617349024"
   }
  ]
 }
