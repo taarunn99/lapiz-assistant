@@ -1,14 +1,12 @@
 {
- "generated": "02 Dec 2026 01:54",
+ "generated": "03 Dec 2026 07:02",
  "window_days": 2,
- "checked_sos": 210,
- "lines": 481,
- "clean_sos": 203,
+ "checked_sos": 113,
+ "lines": 216,
+ "clean_sos": 111,
  "bad_sos": [
   "SO26-06686",
-  "SO26-06908",
-  "SO26-08549",
-  "SO26-09228"
+  "SO26-08549"
  ],
  "problems": [
   {
@@ -21,31 +19,13 @@
    "why": "invoice LB26-16131 updated"
   },
   {
-   "so": "SO26-06908",
-   "customer": "Innovation Systems Group FZE",
-   "item": "Ultrabond Eco P909 2K unit 10kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "16",
-   "shipped": "11",
-   "why": "sales order updated"
-  },
-  {
-   "so": "SO26-06908",
-   "customer": "Innovation Systems Group FZE",
-   "item": "Ultracare HD Cleaner jerrycan 5lt /5.5kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "sales order updated"
-  },
-  {
    "so": "SO26-08549",
    "customer": "EXCLUSIVE SWIMMING POOLS",
    "item": "DM Dulux Wall Primer Plast 18L",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20945 updated"
+   "why": "invoice LB26-21005 updated"
   },
   {
    "so": "SO26-08549",
@@ -54,7 +34,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20945 updated"
+   "why": "invoice LB26-21005 updated"
   },
   {
    "so": "SO26-08549",
@@ -63,7 +43,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20945 updated"
+   "why": "invoice LB26-21005 updated"
   },
   {
    "so": "SO26-08549",
@@ -72,7 +52,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20945 updated"
+   "why": "invoice LB26-21005 updated"
   },
   {
    "so": "SO26-08549",
@@ -81,7 +61,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "4",
    "shipped": "1",
-   "why": "invoice LB26-20945 updated"
+   "why": "invoice LB26-21005 updated"
   },
   {
    "so": "SO26-08549",
@@ -90,7 +70,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "3",
    "shipped": "0",
-   "why": "invoice LB26-20945 updated"
+   "why": "invoice LB26-21005 updated"
   },
   {
    "so": "SO26-08549",
@@ -99,7 +79,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "3",
    "shipped": "0",
-   "why": "invoice LB26-20945 updated"
+   "why": "invoice LB26-21005 updated"
   },
   {
    "so": "SO26-08549",
@@ -108,16 +88,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
    "shipped": "0",
-   "why": "invoice LB26-20945 updated"
-  },
-  {
-   "so": "SO26-09228",
-   "customer": "TOTO TRADING LLC",
-   "item": "Ultracare HD Cleaner jerrycan 1lt /1.1kg (box of 10)",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "2",
-   "shipped": "0",
-   "why": "invoice LB26-22675 updated"
+   "why": "invoice LB26-21005 updated"
   }
  ],
  "alerts": [
@@ -127,5 +98,5 @@
    "when": "2026-10-30"
   }
  ],
- "calls": 670
+ "calls": 323
 }
