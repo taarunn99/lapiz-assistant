@@ -1,102 +1,11 @@
 {
- "generated": "03 Dec 2026 07:02",
+ "generated": "04 Dec 2026 08:45",
  "window_days": 2,
- "checked_sos": 113,
- "lines": 216,
- "clean_sos": 111,
- "bad_sos": [
-  "SO26-06686",
-  "SO26-08549"
- ],
- "problems": [
-  {
-   "so": "SO26-06686",
-   "customer": "HAMMER F I L CONTRACTING L.L.C",
-   "item": "Keraflex Maxi S1 (N) Zero White bag 25kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "20",
-   "shipped": "2",
-   "why": "invoice LB26-16131 updated"
-  },
-  {
-   "so": "SO26-08549",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "DM Dulux Wall Primer Plast 18L",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "invoice LB26-21005 updated"
-  },
-  {
-   "so": "SO26-08549",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "DM DULUX TRADE MATT OFF WHITE 20KG",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "invoice LB26-21005 updated"
-  },
-  {
-   "so": "SO26-08549",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "Primer SN A+B 20 KG",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "invoice LB26-21005 updated"
-  },
-  {
-   "so": "SO26-08549",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "DM Dulux Stucco Plast 3.6L",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "invoice LB26-21005 updated"
-  },
-  {
-   "so": "SO26-08549",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "Ultracolor Plus 176 ALU bag 5kg (box of 4)",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "4",
-   "shipped": "1",
-   "why": "invoice LB26-21005 updated"
-  },
-  {
-   "so": "SO26-08549",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "9\"x1.75\" Cage Refill - Polyester Blue (10mm pile) - Roll Roy",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "3",
-   "shipped": "0",
-   "why": "invoice LB26-21005 updated"
-  },
-  {
-   "so": "SO26-08549",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "9\"x1.75\" Cage Frame - Roll Roy",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "3",
-   "shipped": "0",
-   "why": "invoice LB26-21005 updated"
-  },
-  {
-   "so": "SO26-08549",
-   "customer": "EXCLUSIVE SWIMMING POOLS",
-   "item": "PUTTY SCRAPER; ONE PIECE DESIGN WITH SOFT COVER; #420 STAINLESS STEEL; FINE POLISHED SOFT BLADE 6\"",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "invoice LB26-21005 updated"
-  }
- ],
- "alerts": [
-  {
-   "so": "SO26-08549",
-   "text": "LB-STOCKSYNC ALERT (LB26-20858 void): sales return create failed: The quantity returned cannot be more than the quantity ordered/shipped.",
-   "when": "2026-10-30"
-  }
- ],
- "calls": 323
+ "checked_sos": 79,
+ "lines": 156,
+ "clean_sos": 79,
+ "bad_sos": [],
+ "problems": [],
+ "alerts": [],
+ "calls": 205
 }
