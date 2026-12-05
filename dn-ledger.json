@@ -127622,7 +127622,7 @@
   "date": "2026-12-01",
   "first_attached": "2026-12-01 13:49",
   "invoice_id": "3540083000059670217",
-  "last_reminded": "2026-12-03",
+  "last_reminded": "2026-12-05",
   "lines": {
    "3540083000059670225": {
     "delivered": 4.0,
@@ -127703,7 +127703,7 @@
   "date": "2026-12-01",
   "first_attached": "2026-12-01 13:49",
   "invoice_id": "3540083000059684319",
-  "last_reminded": "2026-12-03",
+  "last_reminded": "2026-12-05",
   "lines": {
    "3540083000059684327": {
     "delivered": 0.0,
@@ -129085,7 +129085,7 @@
    "why": "name:FAIL: name on page does not match the invoice's customer"
   }
  ],
- "_last_email": "2026-12-04 09:09",
+ "_last_email": "2026-12-05 17:14",
  "_runs": [
   {
    "already": 0,
