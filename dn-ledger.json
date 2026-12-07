@@ -111477,7 +111477,7 @@
  "LB26-22918": {
   "customer": "TOP REM HOUSE CONTRACTING L.L.C",
   "date": "2026-12-01",
-  "first_attached": "2026-12-07 08:20",
+  "first_attached": "2026-12-07 08:21",
   "invoice_id": "2305879000156620479",
   "last_reminded": "",
   "lines": {
@@ -111498,12 +111498,12 @@
   },
   "notes": [
    {
-    "at": "2026-12-07 08:20",
+    "at": "2026-12-07 08:21",
     "id": "2026-12-07-0819-1-Document_261205_132256.pdf|9"
    }
   ],
   "org": "719219457",
-  "resolved": "2026-12-07 08:20",
+  "resolved": "2026-12-07 08:21",
   "status": "overdue"
  },
  "LB26-22923": {
