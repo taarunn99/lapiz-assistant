@@ -131635,6 +131635,42 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48029709765",
    "why": "name:FAIL, items:FAIL: none of the invoice lines are on the page"
+  },
+  {
+   "at": "2026-12-08 17:21",
+   "customer": "",
+   "date": "2026-12-05",
+   "detail": "name:FAIL, date:ok, items:ok; 1/3 lines on page; 2 line(s) not on this note (pending); qty not readable on 1 line(s); TRN not checked; searched 1 same-day invoice(s) for this customer, none pass all checks; second read at 300 dpi did not match either",
+   "file": "2026-12-08-1717-1-Document_261208_101238 _2_.pdf",
+   "number": "LB26-23109",
+   "page": "2",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48068638199",
+   "why": "name:FAIL: name on page does not match the invoice's customer"
+  },
+  {
+   "at": "2026-12-08 17:21",
+   "customer": "",
+   "date": "2026-12-05",
+   "detail": "name:ok, date:ok, items:FAIL, trn:ok; 2/3 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: SKU 2816325 is on the page but its item name 'Mapetex Sel N 25x1mt roll 25 MTR' is not; TRN match; searched 4 same-day invoice(s) for this customer, none pass all checks [LB26-23099: name:ok",
+   "file": "2026-12-08-1717-1-Document_261208_101238 _2_.pdf",
+   "number": "LB26-23097",
+   "page": "3",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48068638199",
+   "why": "items:FAIL: SKU 2816325 is on the page but its item name 'Mapetex Sel N 25x1mt roll 25 MTR' is not"
+  },
+  {
+   "at": "2026-12-08 17:21",
+   "customer": "",
+   "date": "2026-12-05",
+   "detail": "name:FAIL, date:ok, items:FAIL, trn:ok; 0/2 lines on page; 2 line(s) not on this note (pending); ITEM MISMATCH: none of the invoice lines are on the page; TRN match; searched 1 same-day invoice(s) for this customer, none pass all checks [LB26-23088: name:ok, date:ok, items:FAIL, trn:FAIL; 0/1 lines ",
+   "file": "2026-12-08-1717-1-Document_261208_101238 _2_.pdf",
+   "number": "LB26-23108",
+   "page": "11",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48068638199",
+   "why": "name:FAIL, items:FAIL: none of the invoice lines are on the page"
   }
  ],
  "_last_email": "2026-12-07 19:05",
@@ -133234,6 +133270,18 @@
    "held": 3,
    "pages": 32,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48029709765"
+  },
+  {
+   "already": 29,
+   "at": "2026-12-08 17:21",
+   "attached": 0,
+   "by": "sumon",
+   "files": [
+    "2026-12-08-1717-1-Document_261208_101238 _2_.pdf"
+   ],
+   "held": 3,
+   "pages": 32,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48068638199"
   }
  ]
 }
