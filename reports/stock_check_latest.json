@@ -1,11 +1,33 @@
 {
- "generated": "07 Dec 2026 18:08",
+ "generated": "08 Dec 2026 18:51",
  "window_days": 2,
- "checked_sos": 137,
- "lines": 305,
- "clean_sos": 135,
- "bad_sos": [],
- "problems": [],
+ "checked_sos": 202,
+ "lines": 467,
+ "clean_sos": 194,
+ "bad_sos": [
+  "SO26-05964",
+  "SO26-09073"
+ ],
+ "problems": [
+  {
+   "so": "SO26-05964",
+   "customer": "IDYLLIC INTERIORS LLC",
+   "item": "Ultraplan Eco 20 bag 23kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "60",
+   "shipped": "42",
+   "why": "invoice LB26-14180 updated, sales order updated"
+  },
+  {
+   "so": "SO26-09073",
+   "customer": "HASSAN SHAKER TRADING L.L.C",
+   "item": "Mapetex Sel N 25x1mt roll 25 MTR",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "0",
+   "why": "invoice LB26-22249 updated, sales order updated"
+  }
+ ],
  "alerts": [],
- "calls": 377
+ "calls": 580
 }
