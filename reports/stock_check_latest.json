@@ -1,11 +1,15 @@
 {
- "generated": "08 Dec 2026 18:51",
+ "generated": "09 Dec 2026 21:17",
  "window_days": 2,
- "checked_sos": 202,
- "lines": 467,
- "clean_sos": 194,
+ "checked_sos": 278,
+ "lines": 644,
+ "clean_sos": 264,
  "bad_sos": [
   "SO26-05964",
+  "SO26-08159",
+  "SO26-08778",
+  "SO26-08962",
+  "SO26-08965",
   "SO26-09073"
  ],
  "problems": [
@@ -19,6 +23,51 @@
    "why": "invoice LB26-14180 updated, sales order updated"
   },
   {
+   "so": "SO26-08159",
+   "customer": "SYED SADATH BUILDING & CONSTRUCTION MATERIALS TRADING L.L.C",
+   "item": "Adesilex P9 White bag 25kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "315",
+   "shipped": "252",
+   "why": "sales order updated"
+  },
+  {
+   "so": "SO26-08778",
+   "customer": "GLOBAL CLASSIC BUILDINGS MATERIAL TRADING - L.L.C - S.P.C",
+   "item": "HYDROREP - 5 L",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "5",
+   "shipped": "4",
+   "why": "invoice LB26-21466 updated"
+  },
+  {
+   "so": "SO26-08962",
+   "customer": "SIGNATURE BUILDING MATERIALS TRADING L.L.C",
+   "item": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "2",
+   "shipped": "0",
+   "why": "sales order updated"
+  },
+  {
+   "so": "SO26-08965",
+   "customer": "ROYAL CONTRACTING LLC",
+   "item": "Kerapoxy 100 unit 5kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "1",
+   "why": "invoice LB26-21948 updated"
+  },
+  {
+   "so": "SO26-08965",
+   "customer": "ROYAL CONTRACTING LLC",
+   "item": "Kerapoxy Easy Design 0123 Ancient White unit 3kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "5",
+   "shipped": "0",
+   "why": "invoice LB26-21948 updated"
+  },
+  {
    "so": "SO26-09073",
    "customer": "HASSAN SHAKER TRADING L.L.C",
    "item": "Mapetex Sel N 25x1mt roll 25 MTR",
@@ -28,6 +77,17 @@
    "why": "invoice LB26-22249 updated, sales order updated"
   }
  ],
- "alerts": [],
- "calls": 580
+ "alerts": [
+  {
+   "so": "SO26-08159",
+   "text": "LB-STOCKSYNC ALERT (LB26-19834): partly covered by another package already: Adesilex P9 White bag 25kg invoice qty 252.0 but only 189.0 left to pack; ",
+   "when": "2026-10-17"
+  },
+  {
+   "so": "SO26-08159",
+   "text": "LB-STOCKSYNC ALERT (LB26-19834): package create failed: Quantity recorded cannot be more than quantity ordered.",
+   "when": "2026-10-17"
+  }
+ ],
+ "calls": 834
 }
