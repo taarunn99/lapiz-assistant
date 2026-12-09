@@ -119846,7 +119846,7 @@
   "notes": [
    {
     "at": "2026-12-09 09:23",
-    "id": "2026-12-09-0922-2-Document_261209_091134.pdf|5"
+    "id": "2026-12-09-0922-1-Document_261209_091134.pdf|5"
    }
   ],
   "org": "719219457",
@@ -119878,7 +119878,7 @@
   "notes": [
    {
     "at": "2026-12-09 09:23",
-    "id": "2026-12-09-0922-2-Document_261209_091134.pdf|1"
+    "id": "2026-12-09-0922-1-Document_261209_091134.pdf|1"
    }
   ],
   "org": "719219457",
@@ -119910,7 +119910,7 @@
   "notes": [
    {
     "at": "2026-12-09 09:23",
-    "id": "2026-12-09-0922-2-Document_261209_091134.pdf|4"
+    "id": "2026-12-09-0922-1-Document_261209_091134.pdf|4"
    }
   ],
   "org": "719219457",
@@ -137190,7 +137190,7 @@
   "notes": [
    {
     "at": "2026-12-09 09:23",
-    "id": "2026-12-09-0922-2-Document_261209_091134.pdf|3"
+    "id": "2026-12-09-0922-1-Document_261209_091134.pdf|3"
    }
   ],
   "org": "719219457",
@@ -137581,6 +137581,54 @@
    "page": "8",
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235532414",
+   "why": "name:FAIL, items:FAIL: page has item rows that are not on this invoice: SKU 100900074"
+  },
+  {
+   "at": "2026-12-09 09:24",
+   "customer": "FANS TECHNICAL SERVICES LLC",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-09-0922-1-Document_261209_091134.pdf",
+   "number": "",
+   "page": "2",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235527358",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-09 09:24",
+   "customer": "NASIM MUHAMMAD BUILDING MATERIALS TRADING LLC",
+   "date": "2026-11-26",
+   "detail": "; searched 0 same-day invoice(s) for this customer, none pass all checks; second read at 300 dpi did not match either",
+   "file": "2026-12-09-0922-1-Document_261209_091134.pdf",
+   "number": "",
+   "page": "6",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235527358",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-09 09:24",
+   "customer": "NAJMAT AL QAI \u00a2 Uti. DING MATERIALS TRADING LLC Reference #: NAQ/LPO/26/4331",
+   "date": "2026-12-08",
+   "detail": "; searched 1 same-day invoice(s) for this customer, none pass all checks [LB26-23250: name:ok, date:ok, items:FAIL, trn:FAIL; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: page has item rows that are not on this invoice: SKU 1198 | none of the invoice lines are on the page;",
+   "file": "2026-12-09-0922-1-Document_261209_091134.pdf",
+   "number": "",
+   "page": "7",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235527358",
+   "why": "number not readable: page has item rows that are not on this invoice: SKU 1198"
+  },
+  {
+   "at": "2026-12-09 09:24",
+   "customer": "WOODMANS MEDIFECr LLC",
+   "date": "2026-12-08",
+   "detail": "name:FAIL, date:ok, items:FAIL, trn:ok; 1/4 lines on page; 3 line(s) not on this note (pending); ITEM MISMATCH: page has item rows that are not on this invoice: SKU 100900074; TRN match; searched 0 same-day invoice(s) for this customer, none pass all checks; second read at 300 dpi did not match eith",
+   "file": "2026-12-09-0922-1-Document_261209_091134.pdf",
+   "number": "LB26-23234",
+   "page": "8",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235527358",
    "why": "name:FAIL, items:FAIL: page has item rows that are not on this invoice: SKU 100900074"
   }
  ],
@@ -139229,6 +139277,18 @@
    "held": 0,
    "pages": 52,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48231950651"
+  },
+  {
+   "already": 2,
+   "at": "2026-12-09 09:24",
+   "attached": 2,
+   "by": "sumon",
+   "files": [
+    "2026-12-09-0922-1-Document_261209_091134.pdf"
+   ],
+   "held": 4,
+   "pages": 8,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235527358"
   },
   {
    "already": 0,
