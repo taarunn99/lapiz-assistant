@@ -119828,6 +119828,95 @@
   "resolved": "2026-12-09 08:27",
   "status": "paid"
  },
+ "LB26-23261": {
+  "customer": "GRATIS BUILDING AND CONSTRUCTION MATERIAL TRADING LLC",
+  "date": "2026-12-08",
+  "first_attached": "2026-12-09 09:23",
+  "invoice_id": "2305879000157411109",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157411113": {
+    "delivered": 189.0,
+    "invoiced": 189.0,
+    "name": "Adesilex P9 Grey bag 25kg",
+    "sku": "6125",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-09 09:23",
+    "id": "2026-12-09-0922-2-Document_261209_091134.pdf|5"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-09 09:23",
+  "status": "sent"
+ },
+ "LB26-23280": {
+  "customer": "TOP REM HOUSE CONTRACTING L.L.C",
+  "date": "2026-12-08",
+  "first_attached": "2026-12-09 09:23",
+  "invoice_id": "2305879000157412623",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157412628": {
+    "delivered": 38.0,
+    "invoiced": 38.0,
+    "name": "Alum Shadow Gap Profile S0015 White",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157412629": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-09 09:23",
+    "id": "2026-12-09-0922-2-Document_261209_091134.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-09 09:23",
+  "status": "paid"
+ },
+ "LB26-23303": {
+  "customer": "ATELIER SKY FITOUT (FZE)",
+  "date": "2026-12-08",
+  "first_attached": "2026-12-09 09:23",
+  "invoice_id": "2305879000157427579",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157427580": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157427586": {
+    "delivered": 35.0,
+    "invoiced": 35.0,
+    "name": "Pragma Flex White 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-09 09:23",
+    "id": "2026-12-09-0922-2-Document_261209_091134.pdf|4"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-09 09:23",
+  "status": "paid"
+ },
  "LBAD26-05469": {
   "customer": "FH FITNESS EQUIPMENT TRADING - L.L.C - O.P.C",
   "date": "2026-10-10",
@@ -137083,6 +137172,31 @@
   "resolved": "2026-11-25 08:49",
   "status": "sent"
  },
+ "LBSJ26-02100": {
+  "customer": "AL JUNAIBI BUILDING MATERIALS TRADING LLC",
+  "date": "2026-12-05",
+  "first_attached": "2026-12-09 09:23",
+  "invoice_id": "2305879000157149781",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157149785": {
+    "delivered": 0.0,
+    "invoiced": 20.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 1
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-09 09:23",
+    "id": "2026-12-09-0922-2-Document_261209_091134.pdf|3"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-09 09:23",
+  "status": "sent"
+ },
  "_cn_attached": [
   "CN26-00454",
   "CN26-00477",
@@ -137420,6 +137534,54 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48228323228",
    "why": "number not readable: none of the invoice lines are on the page"
+  },
+  {
+   "at": "2026-12-09 09:24",
+   "customer": "FANS TECHNICAL SERVICES LLC",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-09-0922-2-Document_261209_091134.pdf",
+   "number": "",
+   "page": "2",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235532414",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-09 09:24",
+   "customer": "NASIM MUHAMMAD BUILDING MATERIALS TRADING LLC",
+   "date": "2026-11-26",
+   "detail": "; searched 0 same-day invoice(s) for this customer, none pass all checks; second read at 300 dpi did not match either",
+   "file": "2026-12-09-0922-2-Document_261209_091134.pdf",
+   "number": "",
+   "page": "6",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235532414",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-09 09:24",
+   "customer": "NAJMAT AL QAI \u00a2 Uti. DING MATERIALS TRADING LLC Reference #: NAQ/LPO/26/4331",
+   "date": "2026-12-08",
+   "detail": "; searched 1 same-day invoice(s) for this customer, none pass all checks [LB26-23250: name:ok, date:ok, items:FAIL, trn:FAIL; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: page has item rows that are not on this invoice: SKU 1198 | none of the invoice lines are on the page;",
+   "file": "2026-12-09-0922-2-Document_261209_091134.pdf",
+   "number": "",
+   "page": "7",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235532414",
+   "why": "number not readable: page has item rows that are not on this invoice: SKU 1198"
+  },
+  {
+   "at": "2026-12-09 09:24",
+   "customer": "WOODMANS MEDIFECr LLC",
+   "date": "2026-12-08",
+   "detail": "name:FAIL, date:ok, items:FAIL, trn:ok; 1/4 lines on page; 3 line(s) not on this note (pending); ITEM MISMATCH: page has item rows that are not on this invoice: SKU 100900074; TRN match; searched 0 same-day invoice(s) for this customer, none pass all checks; second read at 300 dpi did not match eith",
+   "file": "2026-12-09-0922-2-Document_261209_091134.pdf",
+   "number": "LB26-23234",
+   "page": "8",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235532414",
+   "why": "name:FAIL, items:FAIL: page has item rows that are not on this invoice: SKU 100900074"
   }
  ],
  "_last_email": "2026-12-08 19:25",
@@ -139067,6 +139229,18 @@
    "held": 0,
    "pages": 52,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48231950651"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-09 09:24",
+   "attached": 4,
+   "by": "sumon",
+   "files": [
+    "2026-12-09-0922-2-Document_261209_091134.pdf"
+   ],
+   "held": 4,
+   "pages": 8,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48235532414"
   }
  ]
 }
