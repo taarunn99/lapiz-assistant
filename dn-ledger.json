@@ -124235,6 +124235,56 @@
   "resolved": "2026-12-10 09:24",
   "status": "paid"
  },
+ "LBAD26-05147": {
+  "customer": "ABU DHABI ARCH BUILDING MATERIALS",
+  "date": "2026-09-26",
+  "first_attached": "2026-12-10 10:19",
+  "invoice_id": "3540083000054262567",
+  "last_reminded": "",
+  "lines": {
+   "3540083000054262574": {
+    "delivered": 40.0,
+    "invoiced": 40.0,
+    "name": "Mapeset Grey bag 25kg",
+    "sku": "6625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-10 10:19",
+    "id": "2026-12-10-1019-1-Receipt_2026-12-10_101750.pdf|2"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-10 10:19",
+  "status": "overdue"
+ },
+ "LBAD26-05152": {
+  "customer": "ABU DHABI ARCH BUILDING MATERIALS",
+  "date": "2026-09-28",
+  "first_attached": "2026-12-10 10:19",
+  "invoice_id": "3540083000054318276",
+  "last_reminded": "",
+  "lines": {
+   "3540083000054318283": {
+    "delivered": 3.0,
+    "invoiced": 3.0,
+    "name": "Adesilex P10 bag 25kg",
+    "sku": "277225",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-10 10:19",
+    "id": "2026-12-10-1019-1-Receipt_2026-12-10_101750.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-10 10:19",
+  "status": "overdue"
+ },
  "LBAD26-05469": {
   "customer": "FH FITNESS EQUIPMENT TRADING - L.L.C - O.P.C",
   "date": "2026-10-10",
@@ -144330,6 +144380,18 @@
    "held": 3,
    "pages": 75,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48479089730"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-10 10:20",
+   "attached": 2,
+   "by": "Aquib",
+   "files": [
+    "2026-12-10-1019-1-Receipt_2026-12-10_101750.pdf"
+   ],
+   "held": 0,
+   "pages": 2,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48486371853"
   }
  ]
 }
