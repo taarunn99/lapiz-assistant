@@ -33894,6 +33894,31 @@
   "resolved": "2026-11-02 16:06",
   "status": "sent"
  },
+ "LB26-19439": {
+  "customer": "ARCO ZEST BUILDING MATERIALS TRADING LLC",
+  "date": "2026-10-13",
+  "first_attached": "2026-12-11 16:28",
+  "invoice_id": "2305879000151155139",
+  "last_reminded": "",
+  "lines": {
+   "2305879000151155143": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "DS INSPIRE XT MATT BASE A 16.5L",
+    "sku": "5313187",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 16:28",
+    "id": "2026-12-11-1628-1-Document_261211_162914.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-11 16:28",
+  "status": "overdue"
+ },
  "LB26-19440": {
   "customer": "DMDC CONTRACTING LLC",
   "date": "2026-10-13",
@@ -147236,6 +147261,18 @@
    "held": 0,
    "pages": 75,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48716648014"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-11 16:29",
+   "attached": 1,
+   "by": "Ryan",
+   "files": [
+    "2026-12-11-1628-1-Document_261211_162914.pdf"
+   ],
+   "held": 0,
+   "pages": 1,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48782668154"
   }
  ]
 }
