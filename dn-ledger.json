@@ -144346,6 +144346,38 @@
   "resolved": "",
   "status": "overdue"
  },
+ "LBAD26-06816": {
+  "customer": "ALTAQASIM CONTRACTING",
+  "date": "2026-12-10",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060647570",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060647571": {
+    "delivered": 60.0,
+    "invoiced": 60.0,
+    "name": "Adesilex P9 Grey bag 25kg",
+    "sku": "6125",
+    "unreadable": 0
+   },
+   "3540083000060647572": {
+    "delivered": 0.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE -",
+    "sku": "",
+    "unreadable": 1
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|10"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
  "LBAD26-06817": {
   "customer": "SAEED AL ZAABI BUILDING MATERIAL TRADING LLC M 13",
   "date": "2026-12-10",
@@ -144565,6 +144597,441 @@
   ],
   "org": "791250515",
   "resolved": "2026-12-11 08:11",
+  "status": "sent"
+ },
+ "LBAD26-06825": {
+  "customer": "GALLERY TECHNICAL POOL",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060688096",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060688097": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   },
+   "3540083000060688098": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "YHFibreMesh-0150 50mtr",
+    "sku": "OYHFIBREMESH",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|17"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
+ "LBAD26-06826": {
+  "customer": "ADLER GENERAL TRADING - L.L.C",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060685010",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060685015": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Kerapoxy 132 unit 5kg",
+    "sku": "4513205",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|16"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
+ "LBAD26-06827": {
+  "customer": "PROMAK GENERAL CONTRACTING LLC",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060688210",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060688211": {
+    "delivered": 25.0,
+    "invoiced": 25.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|15"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
+ "LBAD26-06828": {
+  "customer": "SOLAR POWER ELECTRICALS L.L.C",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060688326",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060688334": {
+    "delivered": 24.0,
+    "invoiced": 24.0,
+    "name": "Mapesil AC Zero 132 crt 310ml (box of 12)",
+    "sku": "4813242IT",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|14"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "sent"
+ },
+ "LBAD26-06829": {
+  "customer": "NOOR AL ARAB BUILDING MATERIAL L.L.C - S.P.C",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060685169",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060685177": {
+    "delivered": 126.0,
+    "invoiced": 126.0,
+    "name": "Mapeset Grey bag 25kg",
+    "sku": "6625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|13"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
+ "LBAD26-06831": {
+  "customer": "GREENLINE LASTING AND TILE WORKS LLC",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060688433",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060688440": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "Pragma Special Grey 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|12"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "sent"
+ },
+ "LBAD26-06832": {
+  "customer": "WATER SMASH POOLS INSTALLATION - L.L.C",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060688533",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060688541": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   },
+   "3540083000060688542": {
+    "delivered": 6.0,
+    "invoiced": 6.0,
+    "name": "Pragma Special Grey 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|11"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "sent"
+ },
+ "LBAD26-06833": {
+  "customer": "EMCC COMPANY LLC",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060688717",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060688722": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Adesilex PG2 TG unit 6kg",
+    "sku": "57507",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|9"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
+ "LBAD26-06834": {
+  "customer": "GALLERY TECHNICAL POOL",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060688819",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060688820": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|8"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
+ "LBAD26-06835": {
+  "customer": "PERFECT LINE GENERAL CONTRACTING LLC",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060688914",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060688915": {
+    "delivered": 3.0,
+    "invoiced": 3.0,
+    "name": "Kerapoxy 113  units 10 kg",
+    "sku": "4511310",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|7"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
+ "LBAD26-06836": {
+  "customer": "BRAVA CASA INTERIOR LLC",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:40",
+  "invoice_id": "3540083000060743025",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060743032": {
+    "delivered": 15.0,
+    "invoiced": 15.0,
+    "name": "Ultracolor Plus 112 ALU bag 5kg (box of 4)",
+    "sku": "6011245A",
+    "unreadable": 0
+   },
+   "3540083000060743033": {
+    "delivered": 8.0,
+    "invoiced": 8.0,
+    "name": "Ultracolor Plus 103 ALU bag 5kg (box of 4)",
+    "sku": "6010345A",
+    "unreadable": 0
+   },
+   "3540083000060743034": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "Ultracolor Plus 123 ALU bag 5kg (box of 4)",
+    "sku": "60012345A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:40",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|6"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:40",
+  "status": "paid"
+ },
+ "LBAD26-06837": {
+  "customer": "SK SWIMMING POOL MAINTANANCE",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:39",
+  "invoice_id": "3540083000060743281",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060743286": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Kerapoxy 100 unit 5kg",
+    "sku": "4510005",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:39",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|5"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:39",
+  "status": "paid"
+ },
+ "LBAD26-06839": {
+  "customer": "ELEGANTFLOOR FOR FLOOR AND WALL TILING WORKS CO. L.L.C",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:39",
+  "invoice_id": "3540083000060743566",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060743567": {
+    "delivered": 13.0,
+    "invoiced": 13.0,
+    "name": "Ultraplan Eco 20 bag 23kg",
+    "sku": "1491523",
+    "unreadable": 0
+   },
+   "3540083000060743568": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Primer G jerrycan 5kg",
+    "sku": "20105",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:39",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|4"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:39",
+  "status": "sent"
+ },
+ "LBAD26-06840": {
+  "customer": "SUPER NAS BUILDING MATERIALS - L.L.C - S.P.C",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:39",
+  "invoice_id": "3540083000060692042",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060692049": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Ultracolor Plus 137 ALU bag 5kg (box of 4)",
+    "sku": "6013745A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:39",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|3"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:39",
+  "status": "sent"
+ },
+ "LBAD26-06841": {
+  "customer": "GALLERY TECHNICAL POOL",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:39",
+  "invoice_id": "3540083000060692114",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060692119": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:39",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|2"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:39",
+  "status": "paid"
+ },
+ "LBAD26-06842": {
+  "customer": "IMPERIAL MIDDLE EAST BUILDING MATERIAL TRADING LLC",
+  "date": "2026-12-11",
+  "first_attached": "2026-12-11 17:39",
+  "invoice_id": "3540083000060692276",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060692283": {
+    "delivered": 3.0,
+    "invoiced": 3.0,
+    "name": "I Mat 60 - 1 x 100 m",
+    "sku": "12025",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-11 17:39",
+    "id": "2026-12-11-1738-1-11-12-DN.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-11 17:39",
   "status": "sent"
  },
  "LBSJ26-01636": {
@@ -147273,6 +147740,18 @@
    "held": 0,
    "pages": 1,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48782668154"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-11 17:41",
+   "attached": 17,
+   "by": "Aquib",
+   "files": [
+    "2026-12-11-1738-1-11-12-DN.pdf"
+   ],
+   "held": 0,
+   "pages": 17,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/48794085285"
   }
  ]
 }
