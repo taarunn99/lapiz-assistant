@@ -1,9 +1,9 @@
 {
- "generated": "10 Dec 2026 22:52",
+ "generated": "12 Dec 2026 00:02",
  "window_days": 2,
- "checked_sos": 349,
- "lines": 731,
- "clean_sos": 333,
+ "checked_sos": 314,
+ "lines": 602,
+ "clean_sos": 303,
  "bad_sos": [
   "SO26-04305",
   "SO26-05305",
@@ -11,9 +11,6 @@
   "SO26-07698",
   "SO26-08282",
   "SO26-08499",
-  "SO26-08778",
-  "SO26-08962",
-  "SO26-08965",
   "SO26-09486"
  ],
  "problems": [
@@ -99,42 +96,6 @@
    "why": "invoice LB26-20710 updated, sales order updated"
   },
   {
-   "so": "SO26-08778",
-   "customer": "GLOBAL CLASSIC BUILDINGS MATERIAL TRADING - L.L.C - S.P.C",
-   "item": "HYDROREP - 5 L",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "5",
-   "shipped": "4",
-   "why": "invoice LB26-21466 updated"
-  },
-  {
-   "so": "SO26-08962",
-   "customer": "SIGNATURE BUILDING MATERIALS TRADING L.L.C",
-   "item": "Keraflex Maxi S1 (N) Zero White bag 25kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "2",
-   "shipped": "0",
-   "why": "sales order updated"
-  },
-  {
-   "so": "SO26-08965",
-   "customer": "ROYAL CONTRACTING LLC",
-   "item": "Kerapoxy 100 unit 5kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "3",
-   "shipped": "1",
-   "why": "invoice LB26-21948 updated"
-  },
-  {
-   "so": "SO26-08965",
-   "customer": "ROYAL CONTRACTING LLC",
-   "item": "Kerapoxy Easy Design 0123 Ancient White unit 3kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "5",
-   "shipped": "0",
-   "why": "invoice LB26-21948 updated"
-  },
-  {
    "so": "SO26-09486",
    "customer": "KARST LANDSCAPES L.L.C",
    "item": "SPPG STERLING SILVER 5.2 KG (A+B+C)",
@@ -145,5 +106,5 @@
   }
  ],
  "alerts": [],
- "calls": 1035
+ "calls": 953
 }
