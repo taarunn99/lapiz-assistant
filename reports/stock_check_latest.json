@@ -1,12 +1,11 @@
 {
- "generated": "12 Dec 2026 22:52",
+ "generated": "13 Dec 2026 22:22",
  "window_days": 2,
- "checked_sos": 220,
- "lines": 427,
- "clean_sos": 213,
+ "checked_sos": 160,
+ "lines": 348,
+ "clean_sos": 156,
  "bad_sos": [
-  "SO26-09476",
-  "SO26-09486"
+  "SO26-09476"
  ],
  "problems": [
   {
@@ -17,17 +16,8 @@
    "invoiced": "2",
    "shipped": "0",
    "why": "invoice LB26-23414 updated, sales order updated"
-  },
-  {
-   "so": "SO26-09486",
-   "customer": "KARST LANDSCAPES L.L.C",
-   "item": "SPPG STERLING SILVER 5.2 KG (A+B+C)",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "invoice LB26-23428 updated"
   }
  ],
  "alerts": [],
- "calls": 741
+ "calls": 525
 }
