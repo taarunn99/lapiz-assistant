@@ -124735,7 +124735,7 @@
   "date": "2026-12-10",
   "first_attached": "2026-12-11 09:00",
   "invoice_id": "2305879000157661427",
-  "last_reminded": "",
+  "last_reminded": "2026-12-13",
   "lines": {
    "2305879000157661429": {
     "delivered": 2.0,
@@ -146293,7 +146293,7 @@
   "date": "2026-12-10",
   "first_attached": "2026-12-11 08:12",
   "invoice_id": "3540083000060647271",
-  "last_reminded": "",
+  "last_reminded": "2026-12-13",
   "lines": {
    "3540083000060647278": {
     "delivered": 8.0,
@@ -146403,7 +146403,7 @@
   "date": "2026-12-10",
   "first_attached": "2026-12-11 08:12",
   "invoice_id": "3540083000060647460",
-  "last_reminded": "",
+  "last_reminded": "2026-12-13",
   "lines": {
    "3540083000060647467": {
     "delivered": 0.0,
@@ -146467,7 +146467,7 @@
   "date": "2026-12-10",
   "first_attached": "2026-12-11 08:12",
   "invoice_id": "3540083000060647774",
-  "last_reminded": "",
+  "last_reminded": "2026-12-13",
   "lines": {
    "3540083000060647781": {
     "delivered": 10.0,
@@ -146606,7 +146606,7 @@
   "date": "2026-12-10",
   "first_attached": "2026-12-11 08:12",
   "invoice_id": "3540083000060652124",
-  "last_reminded": "",
+  "last_reminded": "2026-12-13",
   "lines": {
    "3540083000060652125": {
     "delivered": 5.0,
@@ -148486,30 +148486,6 @@
  ],
  "_held": [
   {
-   "at": "2026-11-12 09:09",
-   "customer": "TECHNOFIX TECHNICAL SERVICES L.L.C",
-   "date": "2026-11-11",
-   "detail": "name:ok, date:ok, items:FAIL; 10/10 lines on page; qty not readable on 1 line(s); ITEM MISMATCH: page has item rows that are not on this invoice: SKU 764; TRN not checked; searched 4 same-day invoice(s) for this customer, none pass all checks [LB26-21624: name:ok, date:ok, items:FAIL; 0/1 lines on p",
-   "file": "2026-11-12-0903-1-11 NOV 2026 DN.pdf",
-   "number": "LB26-21620",
-   "page": "14",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/43158787987",
-   "why": "items:FAIL: page has item rows that are not on this invoice: SKU 764"
-  },
-  {
-   "at": "2026-11-12 09:09",
-   "customer": "Himanshu",
-   "date": "2026-11-11",
-   "detail": "name:FAIL, date:ok, items:ok; 1/1 lines on page; TRN not checked; searched 3 same-day invoice(s) for this customer, none pass all checks [LB26-21580: name:ok, date:ok, items:FAIL, trn:FAIL; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: page has item rows that are not on thi",
-   "file": "2026-11-12-0903-1-11 NOV 2026 DN.pdf",
-   "number": "LB26-21567",
-   "page": "54",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/43158787987",
-   "why": "name:FAIL: page has item rows that are not on this invoice: SKU 60136458"
-  },
-  {
    "at": "2026-11-13 12:08",
    "customer": "MOHAMMED HANIF MOHIB ULLAH TECHNICAL SERVICE <",
    "date": "2026-11-06",
@@ -149002,7 +148978,7 @@
    "why": "number not readable"
   }
  ],
- "_last_email": "2026-12-12 23:30",
+ "_last_email": "2026-12-13 22:59",
  "_runs": [
   {
    "already": 0,
