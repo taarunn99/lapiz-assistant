@@ -1,23 +1,63 @@
 {
- "generated": "13 Dec 2026 22:22",
+ "generated": "14 Dec 2026 23:57",
  "window_days": 2,
- "checked_sos": 160,
- "lines": 348,
- "clean_sos": 156,
+ "checked_sos": 208,
+ "lines": 515,
+ "clean_sos": 201,
  "bad_sos": [
-  "SO26-09476"
+  "SO26-05382",
+  "SO26-06064",
+  "SO26-06686",
+  "SO26-09230",
+  "SO26-09486"
  ],
  "problems": [
   {
-   "so": "SO26-09476",
-   "customer": "KSK TRADING LLC",
-   "item": "Kerapoxy Easy Design 0134 Silk unit 3kg",
+   "so": "SO26-05382",
+   "customer": "DAR AL SALAM BUILDING MATERIAL TRADING LLC",
+   "item": "Ultracolor Plus 136 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "2",
+   "invoiced": "8",
    "shipped": "0",
-   "why": "invoice LB26-23414 updated, sales order updated"
+   "why": "invoice LB26-12743 updated"
+  },
+  {
+   "so": "SO26-06064",
+   "customer": "JC MACLEAN INTERNATIONAL FZCO",
+   "item": "DM Dulux Stucco Plast White\u00a030Kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "26",
+   "shipped": "7",
+   "why": "sales order updated"
+  },
+  {
+   "so": "SO26-06686",
+   "customer": "HAMMER F I L CONTRACTING L.L.C",
+   "item": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "20",
+   "shipped": "2",
+   "why": "invoice LB26-16131 updated"
+  },
+  {
+   "so": "SO26-09230",
+   "customer": "NYOMA FOR TECHNICAL SERVICES CONTRACTING CO. L.L.C",
+   "item": "Ultracolor Plus 103 ALU bag 5kg (box of 4)",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "8",
+   "shipped": "5",
+   "why": "invoice LB26-22743 updated, sales order updated"
+  },
+  {
+   "so": "SO26-09486",
+   "customer": "KARST LANDSCAPES L.L.C",
+   "item": "SPPG STERLING SILVER 5.2 KG (A+B+C)",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "sales order updated"
   }
  ],
  "alerts": [],
- "calls": 525
+ "calls": 630
 }
