@@ -130517,6 +130517,108 @@
   "resolved": "2026-12-14 08:50",
   "status": "overdue"
  },
+ "LB26-23646": {
+  "customer": "PACE INTERIOR FZCO",
+  "date": "2026-12-12",
+  "first_attached": "2026-12-15 17:01",
+  "invoice_id": "2305879000157879164",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157879168": {
+    "delivered": 40.0,
+    "invoiced": 40.0,
+    "name": "Ultraplan Eco 20 bag 23kg",
+    "sku": "1491523",
+    "unreadable": 0
+   },
+   "2305879000157879169": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "NP LACQUER THINNER",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157879170": {
+    "delivered": 120.0,
+    "invoiced": 120.0,
+    "name": "PAINTABLE SILICON",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157879171": {
+    "delivered": 12.0,
+    "invoiced": 12.0,
+    "name": "Enifix 350 650ml New (12pcs/Box)",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157879172": {
+    "delivered": 0.0,
+    "invoiced": 2.0,
+    "name": "COTTON RAGS WHITE",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000157879174": {
+    "delivered": 0.0,
+    "invoiced": 24.0,
+    "name": "DR.FIXIT 501 SILICON SEALENT Beige 280G",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000157879175": {
+    "delivered": 24.0,
+    "invoiced": 24.0,
+    "name": "Dr. Fixit Neutral Silicone Sealant White 280ML",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157879176": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "GI SHEET 0.4MM",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157879177": {
+    "delivered": 0.0,
+    "invoiced": 5.0,
+    "name": "THREADED ROD 8 MM",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157879178": {
+    "delivered": 0.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157879182": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Hammer Drill Bit Concrete 8/16 (Pack of 8)",
+    "sku": "2224291",
+    "unreadable": 0
+   },
+   "2305879000157879183": {
+    "delivered": 0.0,
+    "invoiced": 2.0,
+    "name": "Hammer Drill Bit Concrete 12/16 (Pack of 50)",
+    "sku": "2224210",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:01",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|5"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "",
+  "status": "sent"
+ },
  "LB26-23647": {
   "customer": "MEGA CITY BUILDING MATERIALS TRADING L.L.C",
   "date": "2026-12-12",
@@ -132030,6 +132132,293 @@
   "resolved": "2026-12-14 08:46",
   "status": "sent"
  },
+ "LB26-23702": {
+  "customer": "DESERT DELIGHT IRRIGATION EQUIPMENT TRADING LLC",
+  "date": "2026-12-14",
+  "first_attached": "2026-12-15 17:02",
+  "invoice_id": "2305879000157975030",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157975034": {
+    "delivered": 70.0,
+    "invoiced": 70.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   },
+   "2305879000157975035": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Kerabond T White bag 25kg",
+    "sku": "1225",
+    "unreadable": 0
+   },
+   "2305879000157975036": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Adesilex P9 White bag 25kg",
+    "sku": "5125",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:02",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|10"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-15 17:02",
+  "status": "sent"
+ },
+ "LB26-23704": {
+  "customer": "PACE INTERIOR FZCO",
+  "date": "2026-12-14",
+  "first_attached": "2026-12-15 17:01",
+  "invoice_id": "2305879000157975140",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157975144": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DM Dulux HGE Black 16L",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:01",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|6"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-15 17:01",
+  "status": "sent"
+ },
+ "LB26-23705": {
+  "customer": "PACE INTERIOR FZCO",
+  "date": "2026-12-14",
+  "first_attached": "2026-12-15 17:01",
+  "invoice_id": "2305879000157975236",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157975240": {
+    "delivered": 28.0,
+    "invoiced": 28.0,
+    "name": "ECOPRO CEMENT BOARD -  9MM",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157975241": {
+    "delivered": 60.0,
+    "invoiced": 60.0,
+    "name": "GYPSUM BOARD REGULAR 12 MM 8*4 GYPLINE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157975242": {
+    "delivered": 0.0,
+    "invoiced": 100.0,
+    "name": "GI C CHANNEL",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000157975243": {
+    "delivered": 0.0,
+    "invoiced": 100.0,
+    "name": "GI WALL ANGLE",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000157975244": {
+    "delivered": 160.0,
+    "invoiced": 160.0,
+    "name": "GI FURING CHANNEL 35MM",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157975245": {
+    "delivered": 0.0,
+    "invoiced": 10.0,
+    "name": "1 INCH SCREWS(black screw 35mm)",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000157975246": {
+    "delivered": 0.0,
+    "invoiced": 6.0,
+    "name": "1.5 INCH  SCREWS(black screw 35mm)",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000157975247": {
+    "delivered": 0.0,
+    "invoiced": 12.0,
+    "name": "WEDGE ANCHOR",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000157975248": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "TARPAULIN ORANGE 60*60",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157975249": {
+    "delivered": 0.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:01",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|4"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "",
+  "status": "sent"
+ },
+ "LB26-23713": {
+  "customer": "SPORTS LINE PROJECTS AND TECHNICAL SERVICES EST",
+  "date": "2026-12-14",
+  "first_attached": "2026-12-15 17:01",
+  "invoice_id": "2305879000157975645",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157975646": {
+    "delivered": 115.0,
+    "invoiced": 115.0,
+    "name": "Ultraplan Eco 20 bag 23kg",
+    "sku": "1491523",
+    "unreadable": 0
+   },
+   "2305879000157975647": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Primer G jerrycan 25kg",
+    "sku": "20125",
+    "unreadable": 0
+   },
+   "2305879000157975648": {
+    "delivered": 1.0,
+    "invoiced": 2.0,
+    "name": "Primer G jerrycan 5kg",
+    "sku": "20105",
+    "unreadable": 0
+   },
+   "2305879000157975649": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:01",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|9"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "",
+  "status": "sent"
+ },
+ "LB26-23718": {
+  "customer": "ARTEMODE TECHNICAL SERVICES",
+  "date": "2026-12-14",
+  "first_attached": "2026-12-15 17:01",
+  "invoice_id": "2305879000157972688",
+  "last_reminded": "",
+  "lines": {
+   "2305879000157972691": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000157972695": {
+    "delivered": 60.0,
+    "invoiced": 60.0,
+    "name": "H40 Icon Grey 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:01",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|8"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-15 17:01",
+  "status": "sent"
+ },
+ "LB26-23753": {
+  "customer": "GLOBAL CLASSIC BUILDINGS MATERIAL TRADING - L.L.C - S.P.C",
+  "date": "2026-12-14",
+  "first_attached": "2026-12-15 17:01",
+  "invoice_id": "2305879000158052425",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158052433": {
+    "delivered": 13.0,
+    "invoiced": 13.0,
+    "name": "NOSPOT - 200 ML",
+    "sku": "55002012MUL",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:01",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|3"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-15 17:01",
+  "status": "overdue"
+ },
+ "LB26-23756": {
+  "customer": "SAIKS TECHNICAL SERVICES CO. L.L.C",
+  "date": "2026-12-14",
+  "first_attached": "2026-12-15 17:01",
+  "invoice_id": "2305879000158052734",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158052738": {
+    "delivered": 60.0,
+    "invoiced": 60.0,
+    "name": "Tile Fix Universal-Grey 25kg",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158052739": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:01",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|7"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-15 17:01",
+  "status": "overdue"
+ },
  "LB26-23775": {
   "customer": "YADRAM TILES FIXING (L.L.C)",
   "date": "2026-12-14",
@@ -132053,6 +132442,52 @@
   ],
   "org": "719219457",
   "resolved": "2026-12-14 17:50",
+  "status": "sent"
+ },
+ "LB26-23777": {
+  "customer": "DESERT DELIGHT IRRIGATION EQUIPMENT TRADING LLC",
+  "date": "2026-12-14",
+  "first_attached": "2026-12-15 17:01",
+  "invoice_id": "2305879000158059308",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158059310": {
+    "delivered": 0.0,
+    "invoiced": 30.0,
+    "name": "Mapegrout ME06 bag 25kg",
+    "sku": "1501225",
+    "unreadable": 1
+   },
+   "2305879000158059317": {
+    "delivered": 30.0,
+    "invoiced": 8.0,
+    "name": "Kerapoxy Easy Design 0177 Sage unit 3kg",
+    "sku": "5KB017703",
+    "unreadable": 0
+   },
+   "2305879000158059319": {
+    "delivered": 8.0,
+    "invoiced": 6.0,
+    "name": "Mapetex Sel N 25x1mt roll 25 MTR",
+    "sku": "2816325",
+    "unreadable": 0
+   },
+   "2305879000158059321": {
+    "delivered": 6.0,
+    "invoiced": 6.0,
+    "name": "Mapenet 150 roll 1x50mt",
+    "sku": "1781150",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:01",
+    "id": "2026-12-15-1700-1-Document_261215_161913.pdf|1,2"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-15 17:01",
   "status": "sent"
  },
  "LBAD26-05147": {
@@ -155281,6 +155716,18 @@
    "held": 1,
    "pages": 29,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49301183661"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-15 17:02",
+   "attached": 9,
+   "by": "sumon",
+   "files": [
+    "2026-12-15-1700-1-Document_261215_161913.pdf"
+   ],
+   "held": 0,
+   "pages": 10,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49545825166"
   }
  ]
 }
