@@ -132490,6 +132490,38 @@
   "resolved": "2026-12-15 17:01",
   "status": "sent"
  },
+ "LB26-23820": {
+  "customer": "LAPIZ BLUE GENERAL TRADING LLC - ABU DHABI",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "2305879000158018803",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158018805": {
+    "delivered": 15.0,
+    "invoiced": 15.0,
+    "name": "Adesilex G19 Beige unit 10kg",
+    "sku": "41000311",
+    "unreadable": 0
+   },
+   "2305879000158018809": {
+    "delivered": 25.0,
+    "invoiced": 25.0,
+    "name": "DS EASYCLEAN SILK BASE A 16.5 L",
+    "sku": "5301699",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|8"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-15 17:32",
+  "status": "sent"
+ },
  "LBAD26-05147": {
   "customer": "ABU DHABI ARCH BUILDING MATERIALS",
   "date": "2026-09-26",
@@ -148178,6 +148210,45 @@
   "resolved": "2026-12-09 08:59",
   "status": "overdue"
  },
+ "LBAD26-06734": {
+  "customer": "OSPREY INTERIORS L.L.C",
+  "date": "2026-12-07",
+  "first_attached": "2026-12-15 17:33",
+  "invoice_id": "3540083000060355889",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060355896": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Ultracolor Plus 137 ALU bag 5kg (box of 4)",
+    "sku": "6013745A",
+    "unreadable": 0
+   },
+   "3540083000060355897": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Ultracolor Plus 138 ALU bag 5kg (box of 4)",
+    "sku": "6013845A",
+    "unreadable": 0
+   },
+   "3540083000060355898": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Ultracolor Plus 188 ALU bag 5kg (box of 4)",
+    "sku": "60018845A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:33",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|22,23"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:33",
+  "status": "paid"
+ },
  "LBAD26-06735": {
   "customer": "AL TAWASUL GENERAL CONTRACTING",
   "date": "2026-12-08",
@@ -152850,6 +152921,448 @@
   "resolved": "2026-12-14 17:49",
   "status": "paid"
  },
+ "LBAD26-06906": {
+  "customer": "ABU DHABI ARCH BUILDING MATERIALS",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:33",
+  "invoice_id": "3540083000060911063",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060911070": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "Kerabond Plus White bag 25kg",
+    "sku": "3625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:33",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|25"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:33",
+  "status": "sent"
+ },
+ "LBAD26-06907": {
+  "customer": "PINK CITY CERAMIC AND SANITARY TRADING - L.L.C - S.P.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:33",
+  "invoice_id": "3540083000060911153",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060911160": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Adesilex P9 Grey bag 25kg",
+    "sku": "6125",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:33",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|24"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:33",
+  "status": "paid"
+ },
+ "LBAD26-06908": {
+  "customer": "FUSION ARCH GENERAL CONTRACTING L.L.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:33",
+  "invoice_id": "3540083000060911299",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060911306": {
+    "delivered": 89.0,
+    "invoiced": 189.0,
+    "name": "Mapeset White bag 25kg",
+    "sku": "6525",
+    "unreadable": 0
+   },
+   "3540083000060911307": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE -",
+    "sku": "",
+    "unreadable": 0
+   },
+   "3540083000060911308": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "LINEAR SPACER 1MM",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:33",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|20"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "",
+  "status": "sent"
+ },
+ "LBAD26-06909": {
+  "customer": "AL AZRAQ POOLS",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:33",
+  "invoice_id": "3540083000060911444",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060911452": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   },
+   "3540083000060911453": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "Porcelain Plus Green White 25 kg Bag",
+    "sku": "",
+    "unreadable": 0
+   },
+   "3540083000060911454": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Mapetex Sel N 25x1mt roll 25sm",
+    "sku": "2816325",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:33",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|21"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:33",
+  "status": "paid"
+ },
+ "LBAD26-06910": {
+  "customer": "ABU DHABI ARCH BUILDING MATERIALS",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:33",
+  "invoice_id": "3540083000060878263",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060878270": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "Ultracolor Plus 113 ALU bag 5kg (box of 4)",
+    "sku": "6011345A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:33",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|19"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:33",
+  "status": "sent"
+ },
+ "LBAD26-06911": {
+  "customer": "MARWI NASSER MOHAMED MARWI ALMUHARRAMI",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:33",
+  "invoice_id": "3540083000060878350",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060878351": {
+    "delivered": 80.0,
+    "invoiced": 80.0,
+    "name": "Kerabond Plus Grey bag 25kg",
+    "sku": "3925",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:33",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|18"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:33",
+  "status": "paid"
+ },
+ "LBAD26-06912": {
+  "customer": "UNIQUE FORCE GENERAL CONTRACTING",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:33",
+  "invoice_id": "3540083000060911557",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060911564": {
+    "delivered": 3.0,
+    "invoiced": 3.0,
+    "name": "Ultracolor Plus 142 ALU bag 5kg (box of 4)",
+    "sku": "6014245A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:33",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|17"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:33",
+  "status": "sent"
+ },
+ "LBAD26-06913": {
+  "customer": "STAR WAY BUILDING MATERIAL TRADING - L.L.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060878420",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060878421": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Eco Prim Grip Plus bucket 10kg",
+    "sku": "1560110",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|16"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "paid"
+ },
+ "LBAD26-06914": {
+  "customer": "GOLDEN HOME CERAMIC TRADING",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060911723",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060911730": {
+    "delivered": 8.0,
+    "invoiced": 8.0,
+    "name": "Ultracolor Plus 138 ALU bag 5kg (box of 4)",
+    "sku": "6013845A",
+    "unreadable": 0
+   },
+   "3540083000060911731": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Ultracolor Plus 112 ALU bag 5kg (box of 4)",
+    "sku": "6011245A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|15"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "paid"
+ },
+ "LBAD26-06915": {
+  "customer": "DECO VISION COMPANY- WLL",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060911835",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060911842": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "Adesilex P9 White bag 25kg",
+    "sku": "5125",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|14"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "sent"
+ },
+ "LBAD26-06916": {
+  "customer": "AL ABERAH ELECTRICAL & MECHANICAL WORKS",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060911908",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060911916": {
+    "delivered": 40.0,
+    "invoiced": 40.0,
+    "name": "weberfloor Rapid (50 Kg)",
+    "sku": "I000002041",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|13"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "paid"
+ },
+ "LBAD26-06917": {
+  "customer": "IN DETAILS DECORATION L.L.C.",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060920048",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060920055": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|12"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "paid"
+ },
+ "LBAD26-06918": {
+  "customer": "IN DETAILS DECORATION L.L.C.",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060920121",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060920128": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|11"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "paid"
+ },
+ "LBAD26-06919": {
+  "customer": "IN DETAILS DECORATION L.L.C.",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060920194",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060920201": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|10"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "paid"
+ },
+ "LBAD26-06920": {
+  "customer": "IN DETAILS DECORATION L.L.C.",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060920267",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060920274": {
+    "delivered": 37.0,
+    "invoiced": 37.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|9"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "paid"
+ },
+ "LBAD26-06921": {
+  "customer": "LAPIZ BLUE GENERAL TRADING LLC - DUBAI",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-15 17:32",
+  "invoice_id": "3540083000060920394",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060920401": {
+    "delivered": 3.0,
+    "invoiced": 3.0,
+    "name": "Eco Prim T Plus jerrycan 20kg (FO)",
+    "sku": "1559820",
+    "unreadable": 0
+   },
+   "3540083000060920402": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "Ultrabond Eco P909 2K unit 10kg",
+    "sku": "232210",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-15 17:32",
+    "id": "2026-12-15-1730-1-15-12-DN.pdf|7"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-15 17:32",
+  "status": "sent"
+ },
  "LBSJ26-01636": {
   "customer": "HERCULES INT.BLDG MATERIALS TRADING .LLC",
   "date": "2026-10-12",
@@ -153889,6 +154402,78 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49301183661",
    "why": "no invoice numbered LBAD26-068388"
+  },
+  {
+   "at": "2026-12-15 17:34",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-15-1730-1-15-12-DN.pdf",
+   "number": "",
+   "page": "1",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49551641154",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-15 17:34",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-15-1730-1-15-12-DN.pdf",
+   "number": "",
+   "page": "2",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49551641154",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-15 17:34",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-15-1730-1-15-12-DN.pdf",
+   "number": "",
+   "page": "3",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49551641154",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-15 17:34",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-15-1730-1-15-12-DN.pdf",
+   "number": "",
+   "page": "4",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49551641154",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-15 17:34",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-15-1730-1-15-12-DN.pdf",
+   "number": "",
+   "page": "5",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49551641154",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-15 17:34",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-15-1730-1-15-12-DN.pdf",
+   "number": "",
+   "page": "6",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49551641154",
+   "why": "number not readable"
   }
  ],
  "_last_email": "2026-12-15 00:42",
@@ -155728,6 +156313,18 @@
    "held": 0,
    "pages": 10,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49545825166"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-15 17:34",
+   "attached": 18,
+   "by": "Aquib",
+   "files": [
+    "2026-12-15-1730-1-15-12-DN.pdf"
+   ],
+   "held": 6,
+   "pages": 25,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49551641154"
   }
  ]
 }
