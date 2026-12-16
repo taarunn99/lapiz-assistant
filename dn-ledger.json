@@ -153363,6 +153363,152 @@
   "resolved": "2026-12-15 17:32",
   "status": "sent"
  },
+ "LBAD26-06922": {
+  "customer": "TRADECART GENERAL TRADING - L.L.C - O.P.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 08:02",
+  "invoice_id": "3540083000060878549",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060878556": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "Ultracolor Plus 100 ALU bag 5kg (box of 4)",
+    "sku": "6010045A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 08:02",
+    "id": "2026-12-16-0801-1-15-12-DN-rotated.pdf|5,6"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-16 08:02",
+  "status": "overdue"
+ },
+ "LBAD26-06924": {
+  "customer": "FARIS ALHTAILAH GENERAL CONTRACTINGSOLE PROPRIETORSHIP L.L.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 08:02",
+  "invoice_id": "3540083000060920636",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060920641": {
+    "delivered": 11.0,
+    "invoiced": 11.0,
+    "name": "Adesilex G19 Beige unit 10kg",
+    "sku": "41000311",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 08:02",
+    "id": "2026-12-16-0801-1-15-12-DN-rotated.pdf|4"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-16 08:02",
+  "status": "paid"
+ },
+ "LBAD26-06925": {
+  "customer": "WATER SMASH POOLS INSTALLATION - L.L.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 08:02",
+  "invoice_id": "3540083000060920729",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060920737": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "Adesilex P10 bag 25kg",
+    "sku": "277225",
+    "unreadable": 0
+   },
+   "3540083000060920738": {
+    "delivered": 15.0,
+    "invoiced": 15.0,
+    "name": "Kerabond Plus White bag 25kg",
+    "sku": "3625",
+    "unreadable": 0
+   },
+   "3540083000060920739": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 08:02",
+    "id": "2026-12-16-0801-1-15-12-DN-rotated.pdf|3"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-16 08:02",
+  "status": "sent"
+ },
+ "LBAD26-06926": {
+  "customer": "ABU DHABI ARCH BUILDING MATERIALS",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 08:02",
+  "invoice_id": "3540083000060871114",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060871121": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "Ultracolor Plus 123 ALU bag 5kg (box of 4)",
+    "sku": "60012345A",
+    "unreadable": 0
+   },
+   "3540083000060871122": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "Mapeset Grey bag 25kg",
+    "sku": "6625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 08:02",
+    "id": "2026-12-16-0801-1-15-12-DN-rotated.pdf|2"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-16 08:02",
+  "status": "sent"
+ },
+ "LBAD26-06927": {
+  "customer": "ABU DHABI ARCH BUILDING MATERIALS",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 08:02",
+  "invoice_id": "3540083000060920858",
+  "last_reminded": "",
+  "lines": {
+   "3540083000060920865": {
+    "delivered": 0.0,
+    "invoiced": 50.0,
+    "name": "Adesilex P7 Grey bag 25kg",
+    "sku": "2182125",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 08:02",
+    "id": "2026-12-16-0801-1-15-12-DN-rotated.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "",
+  "status": "sent"
+ },
  "LBSJ26-01636": {
   "customer": "HERCULES INT.BLDG MATERIALS TRADING .LLC",
   "date": "2026-10-12",
@@ -156325,6 +156471,18 @@
    "held": 6,
    "pages": 25,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49551641154"
+  },
+  {
+   "already": 18,
+   "at": "2026-12-16 08:04",
+   "attached": 5,
+   "by": "Aquib",
+   "files": [
+    "2026-12-16-0801-1-15-12-DN-rotated.pdf"
+   ],
+   "held": 0,
+   "pages": 25,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49714798140"
   }
  ]
 }
