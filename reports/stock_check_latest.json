@@ -1,20 +1,19 @@
 {
- "generated": "16 Dec 2026 03:45",
+ "generated": "16 Dec 2026 18:48",
  "window_days": 2,
- "checked_sos": 286,
- "lines": 765,
- "clean_sos": 267,
+ "checked_sos": 234,
+ "lines": 674,
+ "clean_sos": 217,
  "bad_sos": [
   "SO26-05382",
-  "SO26-06064",
-  "SO26-06686",
   "SO26-07043",
   "SO26-07083",
   "SO26-07130",
   "SO26-07131",
-  "SO26-09230",
-  "SO26-09486",
-  "SO26-09539"
+  "SO26-08159",
+  "SO26-09539",
+  "SO26-09620",
+  "SOSJ26-00691"
  ],
  "problems": [
   {
@@ -24,25 +23,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "8",
    "shipped": "0",
-   "why": "invoice LB26-12743 updated, invoice LB26-12824 updated"
-  },
-  {
-   "so": "SO26-06064",
-   "customer": "JC MACLEAN INTERNATIONAL FZCO",
-   "item": "DM Dulux Stucco Plast White\u00a030Kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "26",
-   "shipped": "7",
-   "why": "sales order updated"
-  },
-  {
-   "so": "SO26-06686",
-   "customer": "HAMMER F I L CONTRACTING L.L.C",
-   "item": "Keraflex Maxi S1 (N) Zero White bag 25kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "20",
-   "shipped": "2",
-   "why": "invoice LB26-16131 updated"
+   "why": "invoice LB26-12824 updated"
   },
   {
    "so": "SO26-07043",
@@ -684,22 +665,13 @@
    "why": "invoice LB26-17239 updated"
   },
   {
-   "so": "SO26-09230",
-   "customer": "NYOMA FOR TECHNICAL SERVICES CONTRACTING CO. L.L.C",
-   "item": "Ultracolor Plus 103 ALU bag 5kg (box of 4)",
+   "so": "SO26-08159",
+   "customer": "SYED SADATH BUILDING & CONSTRUCTION MATERIALS TRADING L.L.C",
+   "item": "Adesilex P9 White bag 25kg",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "8",
-   "shipped": "5",
-   "why": "invoice LB26-22743 updated, sales order updated"
-  },
-  {
-   "so": "SO26-09486",
-   "customer": "KARST LANDSCAPES L.L.C",
-   "item": "SPPG STERLING SILVER 5.2 KG (A+B+C)",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "sales order updated"
+   "invoiced": "315",
+   "shipped": "252",
+   "why": "invoice LB26-19834 updated"
   },
   {
    "so": "SO26-09539",
@@ -709,6 +681,24 @@
    "invoiced": "2",
    "shipped": "0",
    "why": "invoice LB26-23575 updated, sales order updated"
+  },
+  {
+   "so": "SO26-09620",
+   "customer": "ELFATH ALBURHANI BUILDING MATERIALS TRADING L.L.C",
+   "item": "FUGABELLA COLOR KK 30",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-23800 updated, sales order updated"
+  },
+  {
+   "so": "SOSJ26-00691",
+   "customer": "JABAL HITEEN STONE TR.LLC",
+   "item": "Ultracolor Plus 123 ALU bag 5kg (box of 4)",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LBSJ26-02104 updated, sales order updated"
   }
  ],
  "alerts": [
@@ -716,7 +706,17 @@
    "so": "SO26-07043",
    "text": "LB-STOCKSYNC ALERT (LB26-17262): could not delete shipment of package LB-24070: You cannot delete this shipment as you have recorded a sales return for some of the items.",
    "when": "2026-10-19"
+  },
+  {
+   "so": "SO26-08159",
+   "text": "LB-STOCKSYNC ALERT (LB26-19834): partly covered by another package already: Adesilex P9 White bag 25kg invoice qty 252.0 but only 189.0 left to pack; ",
+   "when": "2026-10-17"
+  },
+  {
+   "so": "SO26-08159",
+   "text": "LB-STOCKSYNC ALERT (LB26-19834): package create failed: Quantity recorded cannot be more than quantity ordered.",
+   "when": "2026-10-17"
   }
  ],
- "calls": 855
+ "calls": 684
 }
