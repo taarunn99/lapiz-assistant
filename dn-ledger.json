@@ -134403,6 +134403,38 @@
   "resolved": "2026-12-16 09:28",
   "status": "paid"
  },
+ "LB26-23790": {
+  "customer": "MARBELLA PRIME TECHNICAL SERVICES L.L.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:10",
+  "invoice_id": "2305879000158018122",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158018126": {
+    "delivered": 50.0,
+    "invoiced": 50.0,
+    "name": "Mapeset White bag 25kg",
+    "sku": "6525",
+    "unreadable": 0
+   },
+   "2305879000158018127": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:10",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|8"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:10",
+  "status": "overdue"
+ },
  "LB26-23791": {
   "customer": "NOOR AL HUTAIB TRADING LLC",
   "date": "2026-12-15",
@@ -134426,6 +134458,31 @@
   ],
   "org": "719219457",
   "resolved": "2026-12-16 09:27",
+  "status": "sent"
+ },
+ "LB26-23792": {
+  "customer": "PURAN RAM TECHNICAL SERVICES CO.L.L.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:10",
+  "invoice_id": "2305879000158018217",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158018221": {
+    "delivered": 252.0,
+    "invoiced": 252.0,
+    "name": "Kerabond Plus Grey bag 25kg",
+    "sku": "3925",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:10",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|7"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:10",
   "status": "sent"
  },
  "LB26-23793": {
@@ -134509,6 +134566,38 @@
   "org": "719219457",
   "resolved": "2026-12-16 09:27",
   "status": "paid"
+ },
+ "LB26-23796": {
+  "customer": "SMOOTH SOLUTION BUILDING MATERIAL TRADING LLC - EMIRATES GLASS",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:10",
+  "invoice_id": "2305879000158018337",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158018339": {
+    "delivered": 70.0,
+    "invoiced": 70.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   },
+   "2305879000158018340": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Adesilex P10 bag 25kg",
+    "sku": "277225",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:10",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|9"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:10",
+  "status": "sent"
  },
  "LB26-23797": {
   "customer": "ENDEAVOUR POOLS INSTALLATION LLC",
@@ -134859,6 +134948,38 @@
   "resolved": "2026-12-16 09:26",
   "status": "overdue"
  },
+ "LB26-23809": {
+  "customer": "RAKHAT CONSTRUCTION LLC",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:09",
+  "invoice_id": "2305879000158018660",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158018664": {
+    "delivered": 126.0,
+    "invoiced": 126.0,
+    "name": "Kerabond T Grey bag 25kg",
+    "sku": "2225",
+    "unreadable": 0
+   },
+   "2305879000158018668": {
+    "delivered": 128.0,
+    "invoiced": 128.0,
+    "name": "Pegoland Uno Plus C1TE Grey 25 kg ( 748 )",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:09",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:09",
+  "status": "sent"
+ },
  "LB26-23810": {
   "customer": "RAJASTHAN NATURAL MARBLES & TILES WORKS",
   "date": "2026-12-15",
@@ -135144,6 +135265,45 @@
   "resolved": "2026-12-15 17:32",
   "status": "sent"
  },
+ "LB26-23821": {
+  "customer": "THE COLLECTIONAL TRADING L.L.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:10",
+  "invoice_id": "2305879000158018898",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158018902": {
+    "delivered": 126.0,
+    "invoiced": 126.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   },
+   "2305879000158018903": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "Triblock P unit 5kg",
+    "sku": "110705",
+    "unreadable": 0
+   },
+   "2305879000158018904": {
+    "delivered": 14.0,
+    "invoiced": 14.0,
+    "name": "EPORIP A+B 2KG",
+    "sku": "A:152102(1.5kg)+B:153102(0.5kg)",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:10",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|5"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:10",
+  "status": "sent"
+ },
  "LB26-23822": {
   "customer": "Muhammad ASAD",
   "date": "2026-12-15",
@@ -135397,6 +135557,31 @@
   "resolved": "2026-12-16 09:25",
   "status": "paid"
  },
+ "LB26-23831": {
+  "customer": "DESERT DELIGHT IRRIGATION EQUIPMENT TRADING LLC",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:10",
+  "invoice_id": "2305879000158090278",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158090280": {
+    "delivered": 44.0,
+    "invoiced": 44.0,
+    "name": "Kerapoxy Adhesive White unit 10kg",
+    "sku": "2511310",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:10",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|6"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:10",
+  "status": "sent"
+ },
  "LB26-23832": {
   "customer": "SMOOTH SOLUTION BUILDING MATERIAL TRADING LLC - SHIP BUILDING",
   "date": "2026-12-15",
@@ -135527,6 +135712,38 @@
   ],
   "org": "719219457",
   "resolved": "2026-12-16 09:25",
+  "status": "paid"
+ },
+ "LB26-23838": {
+  "customer": "FLEX BUILD TECHNICAL SERVICES CO. LLC",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:09",
+  "invoice_id": "2305879000158090619",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158090623": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158090627": {
+    "delivered": 60.0,
+    "invoiced": 60.0,
+    "name": "Pegoland Classic White 20 Kg ( 142 )",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:09",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|4"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:09",
   "status": "paid"
  },
  "LB26-23839": {
@@ -136141,6 +136358,31 @@
   "resolved": "2026-12-16 09:23",
   "status": "sent"
  },
+ "LB26-23862": {
+  "customer": "MODULAR INNOVATIONS LLC",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:10",
+  "invoice_id": "2305879000158108068",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158108072": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:10",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|10"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:10",
+  "status": "sent"
+ },
  "LB26-23863": {
   "customer": "TOP REM HOUSE CONTRACTING L.L.C",
   "date": "2026-12-15",
@@ -136330,6 +136572,38 @@
   "resolved": "2026-12-16 09:23",
   "status": "paid"
  },
+ "LB26-23870": {
+  "customer": "TERRAD CONTRACTING L.L.C",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:10",
+  "invoice_id": "2305879000158108251",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158108252": {
+    "delivered": 100.0,
+    "invoiced": 100.0,
+    "name": "Plastermix-S PLS222-50kg",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158108253": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:10",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|11"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:10",
+  "status": "overdue"
+ },
  "LB26-23872": {
   "customer": "CRETEPRO BUILDING MATERIAL TRADING LLC",
   "date": "2026-12-15",
@@ -136493,6 +136767,31 @@
   "org": "719219457",
   "resolved": "2026-12-16 09:22",
   "status": "paid"
+ },
+ "LB26-23879": {
+  "customer": "MARBLE LIFE GULF",
+  "date": "2026-12-15",
+  "first_attached": "2026-12-16 11:09",
+  "invoice_id": "2305879000158108372",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158108380": {
+    "delivered": 0.0,
+    "invoiced": 62.0,
+    "name": "325 PREMIUM TILE ADHESIVE WHITE 20 KG BAG",
+    "sku": "",
+    "unreadable": 1
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-16 11:09",
+    "id": "2026-12-16-1108-1-15 dec dn.pdf|2"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-16 11:09",
+  "status": "sent"
  },
  "LB26-23880": {
   "customer": "RUKN AL BAYAN CARPENTERY L.L.C",
@@ -160941,6 +161240,18 @@
    "held": 0,
    "pages": 92,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49725412205"
+  },
+  {
+   "already": 1,
+   "at": "2026-12-16 11:11",
+   "attached": 10,
+   "by": "sumon",
+   "files": [
+    "2026-12-16-1108-1-15 dec dn.pdf"
+   ],
+   "held": 0,
+   "pages": 11,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/49741083715"
   }
  ]
 }
