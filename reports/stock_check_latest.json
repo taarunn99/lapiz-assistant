@@ -1,16 +1,15 @@
 {
- "generated": "17 Dec 2026 14:28",
+ "generated": "18 Dec 2026 13:59",
  "window_days": 2,
- "checked_sos": 237,
- "lines": 568,
- "clean_sos": 229,
+ "checked_sos": 174,
+ "lines": 379,
+ "clean_sos": 169,
  "bad_sos": [
   "SO26-05382",
-  "SO26-08159",
   "SO26-09014",
   "SO26-09073",
-  "SO26-09620",
-  "SOSJ26-00691"
+  "SO26-09230",
+  "SO26-09620"
  ],
  "problems": [
   {
@@ -21,15 +20,6 @@
    "invoiced": "8",
    "shipped": "0",
    "why": "invoice LB26-12743 updated, invoice LB26-12824 updated, invoice LB26-13064 updated, invoice LB26-13116 updated, sales order updated"
-  },
-  {
-   "so": "SO26-08159",
-   "customer": "SYED SADATH BUILDING & CONSTRUCTION MATERIALS TRADING L.L.C",
-   "item": "Adesilex P9 White bag 25kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "315",
-   "shipped": "252",
-   "why": "invoice LB26-19834 updated"
   },
   {
    "so": "SO26-09014",
@@ -50,6 +40,15 @@
    "why": "invoice LB26-22249 updated, sales order updated"
   },
   {
+   "so": "SO26-09230",
+   "customer": "NYOMA FOR TECHNICAL SERVICES CONTRACTING CO. L.L.C",
+   "item": "Ultracolor Plus 103 ALU bag 5kg (box of 4)",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "8",
+   "shipped": "5",
+   "why": "invoice LB26-23417 updated, sales order updated"
+  },
+  {
    "so": "SO26-09620",
    "customer": "ELFATH ALBURHANI BUILDING MATERIALS TRADING L.L.C",
    "item": "FUGABELLA COLOR KK 30",
@@ -57,28 +56,8 @@
    "invoiced": "1",
    "shipped": "0",
    "why": "invoice LB26-23800 updated, sales order updated"
-  },
-  {
-   "so": "SOSJ26-00691",
-   "customer": "JABAL HITEEN STONE TR.LLC",
-   "item": "Ultracolor Plus 123 ALU bag 5kg (box of 4)",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
-   "why": "invoice LBSJ26-02104 updated, sales order updated"
   }
  ],
- "alerts": [
-  {
-   "so": "SO26-08159",
-   "text": "LB-STOCKSYNC ALERT (LB26-19834): partly covered by another package already: Adesilex P9 White bag 25kg invoice qty 252.0 but only 189.0 left to pack; ",
-   "when": "2026-10-17"
-  },
-  {
-   "so": "SO26-08159",
-   "text": "LB-STOCKSYNC ALERT (LB26-19834): package create failed: Quantity recorded cannot be more than quantity ordered.",
-   "when": "2026-10-17"
-  }
- ],
- "calls": 770
+ "alerts": [],
+ "calls": 542
 }
