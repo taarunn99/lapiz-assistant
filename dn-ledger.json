@@ -137291,6 +137291,31 @@
   "resolved": "2026-12-16 09:21",
   "status": "paid"
  },
+ "LBAD26-04983": {
+  "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
+  "date": "2026-09-21",
+  "first_attached": "2026-12-18 08:02",
+  "invoice_id": "3540083000053913007",
+  "last_reminded": "",
+  "lines": {
+   "3540083000053913014": {
+    "delivered": 6.0,
+    "invoiced": 6.0,
+    "name": "Mapegrout ME05 bag 25kg",
+    "sku": "1501425",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-18 08:02",
+    "id": "2026-12-18-0802-2-4 D_N.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-18 08:02",
+  "status": "sent"
+ },
  "LBAD26-05147": {
   "customer": "ABU DHABI ARCH BUILDING MATERIALS",
   "date": "2026-09-26",
@@ -137365,6 +137390,63 @@
   "org": "791250515",
   "resolved": "2026-11-10 10:01",
   "status": "paid"
+ },
+ "LBAD26-05833": {
+  "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
+  "date": "2026-10-26",
+  "first_attached": "2026-12-18 08:02",
+  "invoice_id": "3540083000056838894",
+  "last_reminded": "",
+  "lines": {
+   "3540083000056838901": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "Mapesil AC Zero 137 crt 310ml (box of 12)",
+    "sku": "4813742IT",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-18 08:02",
+    "id": "2026-12-18-0802-2-4 D_N.pdf|2"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-18 08:02",
+  "status": "sent"
+ },
+ "LBAD26-05935": {
+  "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
+  "date": "2026-10-29",
+  "first_attached": "2026-12-18 08:03",
+  "invoice_id": "3540083000057111007",
+  "last_reminded": "",
+  "lines": {
+   "3540083000057111014": {
+    "delivered": 3.0,
+    "invoiced": 3.0,
+    "name": "Mapesil AC Zero 188 crt 310ml (box of 12)",
+    "sku": "4818842IT",
+    "unreadable": 0
+   },
+   "3540083000057111015": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Mapesil AC Zero 135 crt 310ml (box of 12)",
+    "sku": "4813542IT",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-18 08:03",
+    "id": "2026-12-18-0802-2-4 D_N.pdf|3"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-18 08:03",
+  "status": "sent"
  },
  "LBAD26-06047": {
   "customer": "BUILD LINK GENERAL CONTRACTING - L.L.C - S.P.C",
@@ -160649,18 +160731,6 @@
  ],
  "_held": [
   {
-   "at": "2026-11-17 08:47",
-   "customer": "AZIZL MARBLE",
-   "date": "2026-11-16",
-   "detail": "name:FAIL, date:ok, items:ok, trn:ok; 1/1 lines on page; TRN match; searched 1 same-day invoice(s) for this customer, none pass all checks; second read at 300 dpi did not match either",
-   "file": "2026-11-17-0840-1-16 nov 2026 DN.pdf",
-   "number": "LB26-21907",
-   "page": "8",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/44018864358",
-   "why": "name:FAIL: name on page does not match the invoice's customer"
-  },
-  {
    "at": "2026-11-20 08:01",
    "customer": "FLOOR EXPO - SOLE PROPRIETORSHIP LLC",
    "date": "2026-11-19",
@@ -163110,6 +163180,18 @@
    "held": 0,
    "pages": 29,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50065029115"
+  },
+  {
+   "already": 1,
+   "at": "2026-12-18 08:03",
+   "attached": 3,
+   "by": "Aquib",
+   "files": [
+    "2026-12-18-0802-2-4 D_N.pdf"
+   ],
+   "held": 0,
+   "pages": 4,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50221598838"
   }
  ]
 }
