@@ -137366,6 +137366,31 @@
   "resolved": "2026-12-10 10:19",
   "status": "overdue"
  },
+ "LBAD26-05167": {
+  "customer": "SAEED AL ZAABI BUILDING MATERIAL TRADING LLC M 13",
+  "date": "2026-09-28",
+  "first_attached": "2026-12-18 08:03",
+  "invoice_id": "3540083000054370962",
+  "last_reminded": "",
+  "lines": {
+   "3540083000054370969": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "Mapetex Sel N 25x1mt roll 25sm",
+    "sku": "2816325",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-18 08:03",
+    "id": "2026-12-18-0802-1-al zaabi2356 _1_.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-18 08:03",
+  "status": "sent"
+ },
  "LBAD26-05469": {
   "customer": "FH FITNESS EQUIPMENT TRADING - L.L.C - O.P.C",
   "date": "2026-10-10",
@@ -137390,6 +137415,31 @@
   "org": "791250515",
   "resolved": "2026-11-10 10:01",
   "status": "paid"
+ },
+ "LBAD26-05650": {
+  "customer": "SAEED AL ZAABI BUILDING MATERIAL TRADING LLC M 13",
+  "date": "2026-10-19",
+  "first_attached": "2026-12-18 08:03",
+  "invoice_id": "3540083000056129109",
+  "last_reminded": "",
+  "lines": {
+   "3540083000056129116": {
+    "delivered": 252.0,
+    "invoiced": 252.0,
+    "name": "Mapeset White bag 25kg",
+    "sku": "6525",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-18 08:03",
+    "id": "2026-12-18-0802-1-al zaabi2356 _1_.pdf|2"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-18 08:03",
+  "status": "sent"
  },
  "LBAD26-05833": {
   "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
@@ -163180,6 +163230,18 @@
    "held": 0,
    "pages": 29,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50065029115"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-18 08:03",
+   "attached": 2,
+   "by": "Aquib",
+   "files": [
+    "2026-12-18-0802-1-al zaabi2356 _1_.pdf"
+   ],
+   "held": 0,
+   "pages": 2,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50221591636"
   },
   {
    "already": 1,
