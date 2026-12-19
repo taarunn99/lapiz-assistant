@@ -162688,6 +162688,18 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50306791133",
    "why": "items:FAIL: SKU 6013745A is on the page but its item name 'Ultracolor Plus 137 ALU bag 5kg (box of 4)' is not"
+  },
+  {
+   "at": "2026-12-19 14:15",
+   "customer": "",
+   "date": "2026-12-19",
+   "detail": "; searched 0 same-day invoice(s) for this customer, none pass all checks; second read at 300 dpi did not match either",
+   "file": "2026-12-19-1414-photos-1p.pdf",
+   "number": "",
+   "page": "1",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50475058483",
+   "why": "number not readable"
   }
  ],
  "_last_email": "2026-12-19 13:59",
@@ -164671,6 +164683,18 @@
    "held": 0,
    "pages": 22,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50456230470"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-19 14:15",
+   "attached": 0,
+   "by": "Aquib",
+   "files": [
+    "2026-12-19-1414-photos-1p.pdf"
+   ],
+   "held": 1,
+   "pages": 1,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50475058483"
   }
  ]
 }
