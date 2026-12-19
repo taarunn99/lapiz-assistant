@@ -1,4 +1,29 @@
 {
+ "LB26-17288": {
+  "customer": "AL ZAABI TRADING",
+  "date": "2026-09-16",
+  "first_attached": "2026-12-19 09:51",
+  "invoice_id": "2305879000147532556",
+  "last_reminded": "",
+  "lines": {
+   "2305879000147532560": {
+    "delivered": 0.0,
+    "invoiced": 2.0,
+    "name": "Aquaflex Roof HR bucket 20kg",
+    "sku": "3L218120",
+    "unreadable": 1
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-19 09:51",
+    "id": "2026-12-19-0951-1-scan _14_.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-19 09:51",
+  "status": "overdue"
+ },
  "LB26-17604": {
   "customer": "GLOBEXTRA TECHNICAL SERVICES LLC",
   "date": "2026-09-21",
@@ -163897,6 +163922,18 @@
    "held": 3,
    "pages": 27,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50306791133"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-19 09:52",
+   "attached": 1,
+   "by": "Aquib",
+   "files": [
+    "2026-12-19-0951-1-scan _14_.pdf"
+   ],
+   "held": 0,
+   "pages": 1,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50451079744"
   }
  ]
 }
