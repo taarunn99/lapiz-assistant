@@ -1,21 +1,39 @@
 {
- "generated": "20 Dec 2026 13:42",
+ "generated": "21 Dec 2026 15:08",
  "window_days": 2,
- "checked_sos": 191,
- "lines": 596,
- "clean_sos": 179,
+ "checked_sos": 186,
+ "lines": 499,
+ "clean_sos": 157,
  "bad_sos": [
+  "SO24-01119",
+  "SO25-01533",
   "SO26-05382",
   "SO26-07043",
   "SO26-07083",
   "SO26-07130",
   "SO26-07131",
-  "SO26-08965",
-  "SO26-08991",
-  "SO26-09771",
+  "SO26-07308",
   "SO26-09772"
  ],
  "problems": [
+  {
+   "so": "SO24-01119",
+   "customer": "Mr . ALI",
+   "item": "ZQTMN/12 Bright satin titanium aluminium 12 mm x 270 cm",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "23",
+   "shipped": "3",
+   "why": "invoice LB24-04204 updated, sales order updated"
+  },
+  {
+   "so": "SO25-01533",
+   "customer": "MR. MOHAMMAD",
+   "item": "LIGNOBOND CHIARO UNITA' 10 KG",
+   "issue": "invoiced and shipped do not match (manually fulfilled 4)",
+   "invoiced": "4",
+   "shipped": "-1",
+   "why": "invoice LB25-03837 updated, sales order updated"
+  },
   {
    "so": "SO26-05382",
    "customer": "DAR AL SALAM BUILDING MATERIAL TRADING LLC",
@@ -23,11 +41,11 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "8",
    "shipped": "0",
-   "why": "invoice LB26-13116 updated"
+   "why": "invoice LB26-13116 updated, invoice LB26-13174 updated"
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 120x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -36,7 +54,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 70x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -45,7 +63,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 75x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -54,7 +72,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 65x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -63,7 +81,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 60x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -72,7 +90,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 55x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -81,7 +99,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 50x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -90,7 +108,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 45x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -99,7 +117,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 40x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -108,7 +126,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 35x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -117,7 +135,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 32x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -126,7 +144,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 30x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -135,7 +153,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 28x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -144,7 +162,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 25x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -153,7 +171,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 22x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -162,7 +180,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Dual Color Brazed Diamond Dry Drill Bit, M14 thread without wax inside 20x74mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -171,7 +189,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Brazed Diamond Dry Drill Bit, M14 thread with wax inside 18mmx64mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -180,7 +198,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Brazed Diamond Dry Drill Bit, M14 thread with wax inside 16mmx64mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -189,7 +207,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Brazed Diamond Dry Drill Bit, M14 thread with wax inside 14mmx64mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -198,7 +216,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Brazed Diamond Dry Drill Bit, M14 thread with wax inside 12x64mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -207,7 +225,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Brazed Diamond Dry Drill Bit, M14 thread with wax inside 10x64mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -216,7 +234,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Brazed Diamond Dry Drill Bit, M14 thread with wax inside 8x64mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -225,7 +243,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Brazed Diamond Dry Drill Bit, M14 thread with wax inside 6x64mm",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -234,7 +252,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "2\" BLUE TIP BRUSH - WHITE BRISTLE",
    "issue": "invoiced and shipped do not match",
    "invoiced": "0",
@@ -243,7 +261,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "ANGLE GRINDER M14 CONNECTION,VARIABLE SPEED 1200W.",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -252,7 +270,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "1200WATT PRO. MIXER ECONOMIC MODEL,230V/50HZ",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -261,7 +279,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "MINI ANGLE GRINDER - PLUS,  VOLTAGE 230V 50Hz. SIX SPEEDS,   5000RPM~15000RPM",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -270,7 +288,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "1x360GREEN Laser Line Accuracy: H/V Line 3mm/10m",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -279,7 +297,7 @@
   },
   {
    "so": "SO26-07043",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "TRIPOD FOR LASER LEVEL",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -288,7 +306,7 @@
   },
   {
    "so": "SO26-07083",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Mapesil AC Zero 100 crt 310ml (box of 12)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "12",
@@ -297,7 +315,7 @@
   },
   {
    "so": "SO26-07083",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Mapesil AC Zero 110 crt 310ml (box of 12)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "12",
@@ -306,7 +324,7 @@
   },
   {
    "so": "SO26-07083",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Mapesil AC Zero 113 crt 310ml (box of 12)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "12",
@@ -315,7 +333,7 @@
   },
   {
    "so": "SO26-07083",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Mapesil AC Zero 120 crt 310ml (box of 12)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -324,7 +342,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 100 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -333,7 +351,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 103 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -342,7 +360,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 114 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -351,7 +369,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 119 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -360,7 +378,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 120 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -369,7 +387,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 131 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -378,7 +396,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 133 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -387,7 +405,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 136 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -396,7 +414,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultracolor Plus 142 ALU bag 5kg (box of 4)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -405,7 +423,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 100 unit 5kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -414,7 +432,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 100 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -423,7 +441,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy Easy Design 0103 White Moon unit 3kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -432,7 +450,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 110 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -441,7 +459,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 110 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -450,7 +468,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 111 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -459,7 +477,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 112 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -468,7 +486,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 113  units 10 kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -477,7 +495,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 113 unit 5kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -486,7 +504,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 114 unit 5kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -495,7 +513,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy Easy Design 0119 London Grey unit 3kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -504,7 +522,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 120 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -513,7 +531,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 120 unit 5kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -522,7 +540,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 130 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -531,7 +549,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 131 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -540,7 +558,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 131 unit 5kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -549,7 +567,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy 132 unit 10kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -558,7 +576,7 @@
   },
   {
    "so": "SO26-07130",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Kerapoxy Easy Design 0137 Caribbean unit 3kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -567,7 +585,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Mapeset Grey bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -576,7 +594,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Adesilex P7 Grey bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -585,7 +603,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Adesilex P9 Grey bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -594,7 +612,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Adesilex P9 White bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -603,7 +621,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Adesilex P10 bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -612,7 +630,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Keraflex Grey bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -621,7 +639,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Keraflex White bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -630,7 +648,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -639,7 +657,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Keraflex Maxi S1 (N) Zero White bag 25kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -648,7 +666,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultralite S2 Flex (N) Grey bag 15kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -657,7 +675,7 @@
   },
   {
    "so": "SO26-07131",
-   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "customer": "SCREW FIX TOOLS HARDWARE BUILDING MATERIALS",
    "item": "Ultralite S2 Flex (N) White bag 15kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "1",
@@ -665,58 +683,13 @@
    "why": "invoice LB26-17239 updated, sales order updated"
   },
   {
-   "so": "SO26-08965",
-   "customer": "ROYAL CONTRACTING LLC",
-   "item": "Kerapoxy 100 unit 5kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "3",
-   "shipped": "1",
-   "why": "invoice LB26-21948 updated"
-  },
-  {
-   "so": "SO26-08965",
-   "customer": "ROYAL CONTRACTING LLC",
-   "item": "Kerapoxy Easy Design 0123 Ancient White unit 3kg",
+   "so": "SO26-07308",
+   "customer": "GRIPMIX FOR BUILDING & CONSTRUCTION MATERIALS TRADING CO. L.L.C",
+   "item": "Adesilex PG2 TG unit 6kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "5",
-   "shipped": "0",
-   "why": "invoice LB26-21948 updated"
-  },
-  {
-   "so": "SO26-08991",
-   "customer": "EPSI INNOV TECHNICAL SERVICES CO. L.L.C",
-   "item": "Ultralite S2 Flex (N) White bag 15kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "60",
-   "shipped": "30",
-   "why": "invoice LB26-22079 updated, sales order updated"
-  },
-  {
-   "so": "SO26-09771",
-   "customer": "Najm AlQama Trading Company",
-   "item": "Kerapoxy Easy Design 0137 Caribbean unit 3kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "120",
-   "shipped": "0",
-   "why": "invoice LB26-24204 updated, sales order updated"
-  },
-  {
-   "so": "SO26-09771",
-   "customer": "Najm AlQama Trading Company",
-   "item": "Kerapoxy Easy Design 0103 White Moon unit 3kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "50",
-   "shipped": "0",
-   "why": "invoice LB26-24204 updated, sales order updated"
-  },
-  {
-   "so": "SO26-09771",
-   "customer": "Najm AlQama Trading Company",
-   "item": "Kerapoxy Easy Design 0123 Ancient White unit 3kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "50",
-   "shipped": "0",
-   "why": "invoice LB26-24204 updated, sales order updated"
+   "shipped": "3",
+   "why": "invoice LB26-17736 updated"
   },
   {
    "so": "SO26-09772",
@@ -735,5 +708,5 @@
    "when": "2026-10-19"
   }
  ],
- "calls": 580
+ "calls": 897
 }
