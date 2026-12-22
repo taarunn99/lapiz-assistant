@@ -168058,6 +168058,31 @@
   "resolved": "2026-12-21 17:46",
   "status": "paid"
  },
+ "LBAD26-07103": {
+  "customer": "STAR WAY BUILDING MATERIAL TRADING - L.L.C",
+  "date": "2026-12-22",
+  "first_attached": "2026-12-22 17:46",
+  "invoice_id": "3540083000061380060",
+  "last_reminded": "",
+  "lines": {
+   "3540083000061380061": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "Eco Prim Grip Plus bucket 10kg",
+    "sku": "1560110",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 17:46",
+    "id": "2026-12-22-1743-1-DO-22-12.pdf|29"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-22 17:46",
+  "status": "paid"
+ },
  "LBSJ26-01636": {
   "customer": "HERCULES INT.BLDG MATERIALS TRADING .LLC",
   "date": "2026-10-12",
@@ -169260,6 +169285,342 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51004614625",
    "why": "name:FAIL: none of the invoice lines are on the page"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "1",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "2",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "3",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "4",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "5",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "6",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "7",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "8",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "9",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "10",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "11",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "12",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "13",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "14",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "15",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "16",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "17",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "18",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "19",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "20",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "21",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "22",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "23",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "24",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "25",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "26",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "27",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
+  },
+  {
+   "at": "2026-12-22 17:47",
+   "customer": "",
+   "date": "",
+   "detail": "; second read at 300 dpi did not match either",
+   "file": "2026-12-22-1743-1-DO-22-12.pdf",
+   "number": "",
+   "page": "28",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732",
+   "why": "number not readable"
   }
  ],
  "_last_email": "2026-12-22 15:25",
@@ -171327,6 +171688,18 @@
    "held": 1,
    "pages": 11,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51004614625"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-22 17:47",
+   "attached": 1,
+   "by": "Aquib",
+   "files": [
+    "2026-12-22-1743-1-DO-22-12.pdf"
+   ],
+   "held": 28,
+   "pages": 29,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51072668732"
   }
  ]
 }
