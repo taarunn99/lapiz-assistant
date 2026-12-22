@@ -138091,6 +138091,38 @@
   "resolved": "2026-12-21 09:07",
   "status": "paid"
  },
+ "LB26-24158": {
+  "customer": "LAVISH CRAFTS TECHNICAL SERVICES L.L.C",
+  "date": "2026-12-19",
+  "first_attached": "2026-12-22 11:54",
+  "invoice_id": "2305879000158527124",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158527125": {
+    "delivered": 15.0,
+    "invoiced": 15.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   },
+   "2305879000158527126": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 11:54",
+    "id": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf|11"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-22 11:54",
+  "status": "overdue"
+ },
  "LB26-24159": {
   "customer": "TEAM 99 CONTRACTING LLC",
   "date": "2026-12-19",
@@ -139715,6 +139747,31 @@
   "resolved": "2026-12-21 09:03",
   "status": "overdue"
  },
+ "LB26-24219": {
+  "customer": "WADI FALCON FOR SOLAR ENERGY SYSTEMS RENTAL EST.",
+  "date": "2026-12-19",
+  "first_attached": "2026-12-22 11:54",
+  "invoice_id": "2305879000158605663",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158605671": {
+    "delivered": 240.0,
+    "invoiced": 240.0,
+    "name": "webercol pro Grey (25 Kg)",
+    "sku": "I000001510",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 11:54",
+    "id": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf|9"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-22 11:54",
+  "status": "overdue"
+ },
  "LB26-24220": {
   "customer": "D B X CONTRACTING LLC",
   "date": "2026-12-19",
@@ -139853,6 +139910,31 @@
   "org": "719219457",
   "resolved": "2026-12-21 09:03",
   "status": "paid"
+ },
+ "LB26-24225": {
+  "customer": "RAKHAT CONSTRUCTION LLC",
+  "date": "2026-12-19",
+  "first_attached": "2026-12-22 11:54",
+  "invoice_id": "2305879000158605773",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158605777": {
+    "delivered": 126.0,
+    "invoiced": 126.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 11:54",
+    "id": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf|7"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-22 11:54",
+  "status": "sent"
  },
  "LB26-24226": {
   "customer": "NASIM MUHAMMAD BUILDING MATERIALS TRADING LLC",
@@ -141019,6 +141101,31 @@
   "resolved": "2026-12-22 09:08",
   "status": "overdue"
  },
+ "LB26-24276": {
+  "customer": "KANZ AL HAYA CARPENTRY & FLOORING CONTRACTING EST.",
+  "date": "2026-12-21",
+  "first_attached": "2026-12-22 11:54",
+  "invoice_id": "2305879000158654711",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158654712": {
+    "delivered": 100.0,
+    "invoiced": 100.0,
+    "name": "Ultraplan Eco 20 bag 23kg",
+    "sku": "1491523",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 11:54",
+    "id": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf|5"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-22 11:54",
+  "status": "overdue"
+ },
  "LB26-24277": {
   "customer": "DEVOOS CONTRACTING LLC",
   "date": "2026-12-21",
@@ -141135,6 +141242,38 @@
   "org": "719219457",
   "resolved": "2026-12-22 09:07",
   "status": "paid"
+ },
+ "LB26-24280": {
+  "customer": "PRAKASH SAHOO BUILDING MATERIALS TRADING LLC",
+  "date": "2026-12-21",
+  "first_attached": "2026-12-22 11:54",
+  "invoice_id": "2305879000158574715",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158574722": {
+    "delivered": 100.0,
+    "invoiced": 100.0,
+    "name": "weberjoint Deco 171  Platinum (4.5 kg)",
+    "sku": "I000001213",
+    "unreadable": 0
+   },
+   "2305879000158574723": {
+    "delivered": 18.0,
+    "invoiced": 18.0,
+    "name": "weberepox easy 171 Platinum Kit (4Kg)",
+    "sku": "I000001193",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 11:54",
+    "id": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf|4"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-22 11:54",
+  "status": "overdue"
  },
  "LB26-24281": {
   "customer": "MONTOLITE BUILDING MATERIAL TRADING LLC",
@@ -141407,6 +141546,38 @@
   "resolved": "2026-12-22 09:07",
   "status": "sent"
  },
+ "LB26-24292": {
+  "customer": "RARE PRECISION GENERAL CONTRACTING - L.L.C - S.P.C",
+  "date": "2026-12-21",
+  "first_attached": "2026-12-22 11:53",
+  "invoice_id": "2305879000158664223",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158664224": {
+    "delivered": 30.0,
+    "invoiced": 30.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   },
+   "2305879000158664225": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 11:53",
+    "id": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-22 11:53",
+  "status": "paid"
+ },
  "LB26-24293": {
   "customer": "ROYAL APEX BUILDING MATERIALS TRADING LLC",
   "date": "2026-12-21",
@@ -141614,6 +141785,31 @@
   "resolved": "2026-12-22 09:06",
   "status": "paid"
  },
+ "LB26-24303": {
+  "customer": "WADI FALCON FOR SOLAR ENERGY SYSTEMS RENTAL EST.",
+  "date": "2026-12-21",
+  "first_attached": "2026-12-22 11:53",
+  "invoice_id": "2305879000158666182",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158666190": {
+    "delivered": 240.0,
+    "invoiced": 240.0,
+    "name": "webercol pro Grey (25 Kg)",
+    "sku": "I000001510",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 11:53",
+    "id": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf|3"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-22 11:53",
+  "status": "overdue"
+ },
  "LB26-24304": {
   "customer": "LATEEF",
   "date": "2026-12-21",
@@ -141791,6 +141987,31 @@
   "org": "719219457",
   "resolved": "2026-12-22 09:06",
   "status": "paid"
+ },
+ "LB26-24310": {
+  "customer": "PLUS SEVEN CONTRACTING L.L.C",
+  "date": "2026-12-21",
+  "first_attached": "2026-12-22 11:53",
+  "invoice_id": "2305879000158666344",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158666348": {
+    "delivered": 150.0,
+    "invoiced": 150.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-22 11:53",
+    "id": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf|2"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-22 11:53",
+  "status": "sent"
  },
  "LB26-24311": {
   "customer": "SMOOTH SOLUTION BUILDING MATERIAL TRADING LLC - EMIRATES GLASS",
@@ -169027,6 +169248,18 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50492704964",
    "why": "no invoice numbered LBAD26-0701"
+  },
+  {
+   "at": "2026-12-22 11:55",
+   "customer": "SCREWFIX BUILDING MATERIALS TRADING L.L.C",
+   "date": "2026-12-19",
+   "detail": "name:FAIL, date:ok, items:ok; 2/2 lines on page; TRN not checked; searched 3 same-day invoice(s) for this customer, none pass all checks [LB26-24188: name:ok, date:ok, items:FAIL, trn:FAIL; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: none of the invoice lines are on the p",
+   "file": "2026-12-22-1153-1-19dec to 21 ddec dn.pdf",
+   "number": "LB26-24196",
+   "page": "10",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51004614625",
+   "why": "name:FAIL: none of the invoice lines are on the page"
   }
  ],
  "_last_email": "2026-12-21 15:42",
@@ -171082,6 +171315,18 @@
    "held": 0,
    "pages": 66,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/50977287686"
+  },
+  {
+   "already": 2,
+   "at": "2026-12-22 11:55",
+   "attached": 8,
+   "by": "sumon",
+   "files": [
+    "2026-12-22-1153-1-19dec to 21 ddec dn.pdf"
+   ],
+   "held": 1,
+   "pages": 11,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51004614625"
   }
  ]
 }
