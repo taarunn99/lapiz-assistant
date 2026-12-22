@@ -1,9 +1,9 @@
 {
- "generated": "21 Dec 2026 15:08",
+ "generated": "22 Dec 2026 14:43",
  "window_days": 2,
- "checked_sos": 186,
- "lines": 499,
- "clean_sos": 157,
+ "checked_sos": 235,
+ "lines": 605,
+ "clean_sos": 205,
  "bad_sos": [
   "SO24-01119",
   "SO25-01533",
@@ -13,7 +13,8 @@
   "SO26-07130",
   "SO26-07131",
   "SO26-07308",
-  "SO26-09772"
+  "SO26-08484",
+  "SO26-08549"
  ],
  "problems": [
   {
@@ -41,7 +42,7 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "8",
    "shipped": "0",
-   "why": "invoice LB26-13116 updated, invoice LB26-13174 updated"
+   "why": "invoice LB26-13174 updated"
   },
   {
    "so": "SO26-07043",
@@ -689,16 +690,79 @@
    "issue": "invoiced and shipped do not match",
    "invoiced": "5",
    "shipped": "3",
-   "why": "invoice LB26-17736 updated"
+   "why": "invoice LB26-17736 updated, invoice LB26-17877 updated, sales order updated"
   },
   {
-   "so": "SO26-09772",
-   "customer": "Saif Salim Matar Salim Almheiri",
-   "item": "Ultracolor Plus 125 ALU bag 5kg (box of 4)",
+   "so": "SO26-08484",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "LINEAR SPACER 2MM",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "8",
+   "invoiced": "10",
+   "shipped": "0",
+   "why": "invoice LB26-20654 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM Dulux Wall Primer Plast 18L",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM DULUX TRADE MATT OFF WHITE 20KG",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "Primer SN A+B 20 KG",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM Dulux Stucco Plast 3.6L",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "Ultracolor Plus 176 ALU bag 5kg (box of 4)",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "4",
    "shipped": "1",
-   "why": "invoice LB26-24212 updated, sales order updated"
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "9\"x1.75\" Cage Refill - Polyester Blue (10mm pile) - Roll Roy",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "9\"x1.75\" Cage Frame - Roll Roy",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "0",
+   "why": "invoice LB26-20861 updated, invoice LB26-20945 updated, sales order updated"
   }
  ],
  "alerts": [
@@ -706,7 +770,12 @@
    "so": "SO26-07043",
    "text": "LB-STOCKSYNC ALERT (LB26-17262): could not delete shipment of package LB-24070: You cannot delete this shipment as you have recorded a sales return for some of the items.",
    "when": "2026-10-19"
+  },
+  {
+   "so": "SO26-08549",
+   "text": "LB-STOCKSYNC ALERT (LB26-20858 void): sales return create failed: The quantity returned cannot be more than the quantity ordered/shipped.",
+   "when": "2026-10-30"
   }
  ],
- "calls": 897
+ "calls": 1072
 }
