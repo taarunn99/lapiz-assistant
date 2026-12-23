@@ -139513,6 +139513,38 @@
   "resolved": "2026-12-21 09:04",
   "status": "paid"
  },
+ "LB26-24212": {
+  "customer": "Saif Salim Matar Salim Almheiri",
+  "date": "2026-12-19",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158605539",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158605543": {
+    "delivered": 8.0,
+    "invoiced": 8.0,
+    "name": "Ultracolor Plus 125 ALU bag 5kg (box of 4)",
+    "sku": "60012545A",
+    "unreadable": 0
+   },
+   "2305879000158605544": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|6"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
+  "status": "paid"
+ },
  "LB26-24213": {
   "customer": "SMOOTH SOLUTION BUILDING MATERIAL TRADING LLC - EMIRATES GLASS",
   "date": "2026-12-19",
@@ -140125,6 +140157,45 @@
   "resolved": "2026-12-21 09:02",
   "status": "paid"
  },
+ "LB26-24233": {
+  "customer": "SAVICA GENERAL TRADING L.L.C",
+  "date": "2026-12-19",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158630035",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158630039": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "Ultralite S2 Flex (N) Grey bag 15kg",
+    "sku": "2431515",
+    "unreadable": 0
+   },
+   "2305879000158630040": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158630044": {
+    "delivered": 200.0,
+    "invoiced": 200.0,
+    "name": "weberfloor Rapid (50 Kg)",
+    "sku": "I000002041",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|2"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
+  "status": "paid"
+ },
  "LB26-24234": {
   "customer": "SIXTYNEWTON TECHNICAL SERVICES LLC",
   "date": "2026-12-19",
@@ -140397,6 +140468,31 @@
   ],
   "org": "719219457",
   "resolved": "2026-12-21 09:01",
+  "status": "paid"
+ },
+ "LB26-24243": {
+  "customer": "SAVICA GENERAL TRADING L.L.C",
+  "date": "2026-12-19",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158629405",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158629412": {
+    "delivered": 120.0,
+    "invoiced": 120.0,
+    "name": "weberfloor Rapid (50 Kg)",
+    "sku": "I000002041",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|4"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
   "status": "paid"
  },
  "LB26-24244": {
@@ -140854,6 +140950,31 @@
   "org": "719219457",
   "resolved": "2026-12-22 09:08",
   "status": "paid"
+ },
+ "LB26-24265": {
+  "customer": "SAVICA GENERAL TRADING L.L.C",
+  "date": "2026-12-21",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158574420",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158574427": {
+    "delivered": 240.0,
+    "invoiced": 240.0,
+    "name": "weberfloor Rapid (50 Kg)",
+    "sku": "I000002041",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|5"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
+  "status": "overdue"
  },
  "LB26-24266": {
   "customer": "DESERT DELIGHT IRRIGATION EQUIPMENT TRADING LLC",
@@ -142605,6 +142726,166 @@
   ],
   "org": "719219457",
   "resolved": "2026-12-22 09:04",
+  "status": "paid"
+ },
+ "LB26-24371": {
+  "customer": "DNB DESIGN CONCEPTS INTERIORS L.L.C",
+  "date": "2026-12-22",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158594867",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158594871": {
+    "delivered": 50.0,
+    "invoiced": 50.0,
+    "name": "Ultralite S2 Flex (N) White bag 15kg",
+    "sku": "2431415",
+    "unreadable": 0
+   },
+   "2305879000158594872": {
+    "delivered": 6.0,
+    "invoiced": 6.0,
+    "name": "Eco Prim Grip Plus bucket 10kg",
+    "sku": "1560110",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|8"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
+  "status": "overdue"
+ },
+ "LB26-24375": {
+  "customer": "ARTEMODE TECHNICAL SERVICES",
+  "date": "2026-12-22",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158594993",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158594998": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158735002": {
+    "delivered": 60.0,
+    "invoiced": 60.0,
+    "name": "H40 Icon Grey 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|10"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
+  "status": "sent"
+ },
+ "LB26-24379": {
+  "customer": "SIGNATURE SPACES INTERIOR DECORATIONS LLC",
+  "date": "2026-12-22",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158735098",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158735104": {
+    "delivered": 200.0,
+    "invoiced": 200.0,
+    "name": "Pragma Flex Grey 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|9"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
+  "status": "overdue"
+ },
+ "LB26-24383": {
+  "customer": "GYPCORE TECHNICAL SERVICES LLC",
+  "date": "2026-12-22",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158732710",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158732715": {
+    "delivered": 8.0,
+    "invoiced": 8.0,
+    "name": "DM Dulux Acrylic Primer Plast 18L",
+    "sku": "6430318",
+    "unreadable": 0
+   },
+   "2305879000158732716": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "DM Dulux Exterior Stucco Plast 18L",
+    "sku": "6430332",
+    "unreadable": 0
+   },
+   "2305879000158732717": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "DS Inspire XT Texture Base A 16.5L",
+    "sku": "5355753",
+    "unreadable": 0
+   },
+   "2305879000158732721": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "DS WS MATT BASE A 16.5 L",
+    "sku": "5301729",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|3"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
+  "status": "paid"
+ },
+ "LB26-24394": {
+  "customer": "SEVEN COLORS BUILDING MATERIALS TRADING L.L.C",
+  "date": "2026-12-22",
+  "first_attached": "2026-12-23 17:11",
+  "invoice_id": "2305879000158735254",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158735258": {
+    "delivered": 800.0,
+    "invoiced": 800.0,
+    "name": "Mapeset Grey bag 25kg",
+    "sku": "6625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-23 17:11",
+    "id": "2026-12-23-1710-1-Document_261223_140352.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-23 17:11",
   "status": "paid"
  },
  "LBAD26-04983": {
@@ -172406,6 +172687,18 @@
    "held": 3,
    "pages": 29,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51245555000"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-23 17:12",
+   "attached": 9,
+   "by": "sumon",
+   "files": [
+    "2026-12-23-1710-1-Document_261223_140352.pdf"
+   ],
+   "held": 0,
+   "pages": 10,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51340410917"
   }
  ]
 }
