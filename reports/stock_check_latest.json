@@ -1,32 +1,70 @@
 {
- "generated": "24 Dec 2026 14:52",
+ "generated": "25 Dec 2026 15:01",
  "window_days": 2,
- "checked_sos": 274,
- "lines": 654,
- "clean_sos": 263,
+ "checked_sos": 280,
+ "lines": 623,
+ "clean_sos": 270,
  "bad_sos": [
-  "SO26-09486",
-  "SO26-09724",
+  "SO25-01578",
+  "SO26-08350",
+  "SO26-08773",
+  "SO26-08965",
   "SO26-09772"
  ],
  "problems": [
   {
-   "so": "SO26-09486",
-   "customer": "KARST LANDSCAPES L.L.C",
-   "item": "SPPG STERLING SILVER 5.2 KG (A+B+C)",
+   "so": "SO25-01578",
+   "customer": "PETROCOAT TECHNICAL SERVICES LLC",
+   "item": "ULTRABOND ECO 571 2K UNITA' 10 KG",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "1",
-   "shipped": "0",
+   "invoiced": "10",
+   "shipped": "1",
    "why": "sales order updated"
   },
   {
-   "so": "SO26-09724",
-   "customer": "XITE FITNESS TRADING L.L.C",
-   "item": "Kerapoxy 100 unit 5kg",
+   "so": "SO26-08350",
+   "customer": "WATERLOFT LANDSCAPE & POOLS L.L.C",
+   "item": "SPPG BRIGHT WHITE 5.2 KG (A+B+C)",
    "issue": "invoiced and shipped do not match",
    "invoiced": "10",
    "shipped": "7",
-   "why": "invoice LB26-24080 updated, sales order updated"
+   "why": "invoice LB26-20177 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08773",
+   "customer": "BJORG CONSTRUCTION L.L.C",
+   "item": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "10",
+   "shipped": "0",
+   "why": "invoice LB26-21476 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08773",
+   "customer": "BJORG CONSTRUCTION L.L.C",
+   "item": "Ultracolor Plus 100 ALU bag 5kg (box of 4)",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "6",
+   "shipped": "0",
+   "why": "invoice LB26-21476 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08965",
+   "customer": "ROYAL CONTRACTING LLC",
+   "item": "Kerapoxy 100 unit 5kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "1",
+   "why": "sales order updated"
+  },
+  {
+   "so": "SO26-08965",
+   "customer": "ROYAL CONTRACTING LLC",
+   "item": "Kerapoxy Easy Design 0123 Ancient White unit 3kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "5",
+   "shipped": "0",
+   "why": "sales order updated"
   },
   {
    "so": "SO26-09772",
@@ -39,5 +77,5 @@
   }
  ],
  "alerts": [],
- "calls": 792
+ "calls": 875
 }
