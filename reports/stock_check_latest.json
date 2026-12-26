@@ -1,15 +1,16 @@
 {
- "generated": "25 Dec 2026 15:01",
+ "generated": "26 Dec 2026 14:33",
  "window_days": 2,
- "checked_sos": 280,
- "lines": 623,
- "clean_sos": 270,
+ "checked_sos": 170,
+ "lines": 298,
+ "clean_sos": 163,
  "bad_sos": [
   "SO25-01578",
   "SO26-08350",
   "SO26-08773",
   "SO26-08965",
-  "SO26-09772"
+  "SO26-09539",
+  "SO26-09851"
  ],
  "problems": [
   {
@@ -67,15 +68,24 @@
    "why": "sales order updated"
   },
   {
-   "so": "SO26-09772",
-   "customer": "Saif Salim Matar Salim Almheiri",
-   "item": "Ultracolor Plus 125 ALU bag 5kg (box of 4)",
+   "so": "SO26-09539",
+   "customer": "GOLDEN LINK CONTRACTING & DECORATION LLC",
+   "item": "Kerapoxy 100 unit 5kg",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "8",
-   "shipped": "1",
-   "why": "invoice LB26-24212 updated"
+   "invoiced": "2",
+   "shipped": "0",
+   "why": "invoice LB26-23575 updated, sales order updated"
+  },
+  {
+   "so": "SO26-09851",
+   "customer": "E A UNITED BUILDING MAINTENANCE L.L.C",
+   "item": "Primer SN A+B 20 KG",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "6",
+   "shipped": "4",
+   "why": "invoice LB26-24493 updated, sales order updated"
   }
  ],
  "alerts": [],
- "calls": 875
+ "calls": 540
 }
