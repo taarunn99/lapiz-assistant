@@ -177117,6 +177117,30 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51900923183",
    "why": "items:FAIL: none of the invoice lines are on the page"
+  },
+  {
+   "at": "2026-12-26 09:13",
+   "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
+   "date": "2026-12-25",
+   "detail": "name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: none of the invoice lines are on the page; TRN match; searched 2 same-day invoice(s) for this customer, none pass all checks [LBAD26-07185: name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on",
+   "file": "2026-12-26-0911-1-WhatsApp Image 2026-12-26 at 08.45.45.pdf",
+   "number": "LBAD26-07185",
+   "page": "1",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51901270169",
+   "why": "items:FAIL: none of the invoice lines are on the page"
+  },
+  {
+   "at": "2026-12-26 09:13",
+   "customer": "SAEED AL ZAAB! GENERAL TRADING LLC",
+   "date": "2026-12-25",
+   "detail": "name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: none of the invoice lines are on the page; TRN match; searched 2 same-day invoice(s) for this customer, none pass all checks [LBAD26-07185: name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on",
+   "file": "2026-12-26-0911-1-WhatsApp Image 2026-12-26 at 08.45.45.pdf",
+   "number": "LBAD26-07184",
+   "page": "2",
+   "pdf": "",
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51901270169",
+   "why": "items:FAIL: none of the invoice lines are on the page"
   }
  ],
  "_last_email": "2026-12-25 15:28",
@@ -179292,6 +179316,18 @@
    "held": 2,
    "pages": 2,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51900923183"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-26 09:13",
+   "attached": 0,
+   "by": "Aquib",
+   "files": [
+    "2026-12-26-0911-1-WhatsApp Image 2026-12-26 at 08.45.45.pdf"
+   ],
+   "held": 2,
+   "pages": 2,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51901270169"
   }
  ]
 }
