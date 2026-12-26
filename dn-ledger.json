@@ -141849,6 +141849,38 @@
   "resolved": "2026-12-22 09:06",
   "status": "sent"
  },
+ "LB26-24300": {
+  "customer": "ARTEMODE TECHNICAL SERVICES",
+  "date": "2026-12-21",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158666092",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158666095": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158666099": {
+    "delivered": 60.0,
+    "invoiced": 60.0,
+    "name": "H40 Icon White 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|9"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "sent"
+ },
  "LB26-24301": {
   "customer": "Vinod",
   "date": "2026-12-21",
@@ -144976,6 +145008,31 @@
   "resolved": "2026-12-24 08:51",
   "status": "paid"
  },
+ "LB26-24424": {
+  "customer": "WADI FALCON FOR SOLAR ENERGY SYSTEMS RENTAL EST.",
+  "date": "2026-12-23",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158794067",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158794075": {
+    "delivered": 120.0,
+    "invoiced": 120.0,
+    "name": "webercol pro Grey (25 Kg)",
+    "sku": "I000001510",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "overdue"
+ },
  "LB26-24425": {
   "customer": "ASPEN CREATIONS LLC",
   "date": "2026-12-23",
@@ -145819,6 +145876,31 @@
   "resolved": "2026-12-24 08:49",
   "status": "paid"
  },
+ "LB26-24453": {
+  "customer": "GLOBAL CLASSIC BUILDINGS MATERIAL TRADING - L.L.C - S.P.C",
+  "date": "2026-12-23",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158794440",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158794445": {
+    "delivered": 14.0,
+    "invoiced": 14.0,
+    "name": "Marbo 2100 Beige 23 kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|4"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "overdue"
+ },
  "LB26-24454": {
   "customer": "UVC TECHNICAL SERVICES LLC",
   "date": "2026-12-23",
@@ -146083,6 +146165,38 @@
   "resolved": "2026-12-24 08:48",
   "status": "paid"
  },
+ "LB26-24467": {
+  "customer": "TOP REM HOUSE CONTRACTING L.L.C",
+  "date": "2026-12-23",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158794679",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158794680": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "Alum Floating Wall Shadow Gap Profile",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158842853": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|2"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "overdue"
+ },
  "LB26-24468": {
   "customer": "RAJASTHAN SUN TECHNICAL WORKS L.L.C",
   "date": "2026-12-23",
@@ -146107,6 +146221,38 @@
   "org": "719219457",
   "resolved": "2026-12-24 08:48",
   "status": "sent"
+ },
+ "LB26-24469": {
+  "customer": "TOP REM HOUSE CONTRACTING L.L.C",
+  "date": "2026-12-23",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158794763",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158794764": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "ALUM U CHANNEL 10MM X 10MM  2.7MTR POLISHED GOLD S0130",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158794765": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|3"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "overdue"
  },
  "LB26-24470": {
   "customer": "KSK TRADING LLC",
@@ -146837,6 +146983,38 @@
   "resolved": "2026-12-24 08:46",
   "status": "paid"
  },
+ "LB26-24496": {
+  "customer": "DESERT DELIGHT IRRIGATION EQUIPMENT TRADING LLC",
+  "date": "2026-12-23",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158858109",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158858113": {
+    "delivered": 70.0,
+    "invoiced": 70.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   },
+   "2305879000158858114": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Adesilex P9 White bag 25kg",
+    "sku": "5125",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|6"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "sent"
+ },
  "LB26-24499": {
   "customer": "SMOOTH SOLUTION BUILDING MATERIAL TRADING LLC - EMIRATES GLASS",
   "date": "2026-12-23",
@@ -146860,6 +147038,191 @@
   ],
   "org": "719219457",
   "resolved": "2026-12-24 08:46",
+  "status": "sent"
+ },
+ "LB26-24502": {
+  "customer": "PACE INTERIOR FZCO",
+  "date": "2026-12-24",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158907026",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158907031": {
+    "delivered": 0.0,
+    "invoiced": 40.0,
+    "name": "Ultraplan Eco 20 bag 23kg",
+    "sku": "1491523",
+    "unreadable": 1
+   },
+   "2305879000158907032": {
+    "delivered": 0.0,
+    "invoiced": 100.0,
+    "name": "BLACK SAND",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000158907034": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000158907092": {
+    "delivered": 0.0,
+    "invoiced": 15.0,
+    "name": "CEMENT",
+    "sku": "",
+    "unreadable": 1
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|10"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "partially_paid"
+ },
+ "LB26-24508": {
+  "customer": "PRAKASH SAHOO BUILDING MATERIALS TRADING LLC",
+  "date": "2026-12-24",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158916023",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158916027": {
+    "delivered": 15.0,
+    "invoiced": 15.0,
+    "name": "Kerapoxy 112 unit 10kg",
+    "sku": "4511210",
+    "unreadable": 0
+   },
+   "2305879000158916028": {
+    "delivered": 75.0,
+    "invoiced": 75.0,
+    "name": "Mapefill GP-ME bag 25kg",
+    "sku": "1510325",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|7"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "overdue"
+ },
+ "LB26-24519": {
+  "customer": "FLORKETT TRADING L.L.C",
+  "date": "2026-12-24",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158916239",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158916245": {
+    "delivered": 0.0,
+    "invoiced": 400.0,
+    "name": "Sphera Star T Ivory - Homogeneous vinyl",
+    "sku": "6700",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|11"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "",
+  "status": "overdue"
+ },
+ "LB26-24533": {
+  "customer": "FUSION ARCH GENERAL CONTRACTING L.L.C",
+  "date": "2026-12-24",
+  "first_attached": "2026-12-26 10:38",
+  "invoice_id": "2305879000158916496",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158916501": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   },
+   "2305879000158916502": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:38",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|8"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:38",
+  "status": "sent"
+ },
+ "LB26-24566": {
+  "customer": "BASELINE BLDG MATERIALS TR L.L.C",
+  "date": "2026-12-25",
+  "first_attached": "2026-12-26 10:39",
+  "invoice_id": "2305879000159076164",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159076165": {
+    "delivered": 504.0,
+    "invoiced": 504.0,
+    "name": "Mapeset Grey bag 25kg",
+    "sku": "6625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:39",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|12"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:39",
+  "status": "overdue"
+ },
+ "LB26-24602": {
+  "customer": "YADRAM TILES FIXING (L.L.C)",
+  "date": "2026-12-25",
+  "first_attached": "2026-12-26 10:39",
+  "invoice_id": "2305879000159121940",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159121941": {
+    "delivered": 189.0,
+    "invoiced": 189.0,
+    "name": "Ultraplan Contract bag 25kg",
+    "sku": "1493225",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-26 10:39",
+    "id": "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf|13"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-26 10:39",
   "status": "sent"
  },
  "LBAD26-04983": {
@@ -177093,54 +177456,6 @@
    "pdf": "",
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51511630282",
    "why": "number not readable: none of the invoice lines are on the page"
-  },
-  {
-   "at": "2026-12-26 09:09",
-   "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
-   "date": "2026-12-25",
-   "detail": "name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: none of the invoice lines are on the page; TRN match; searched 2 same-day invoice(s) for this customer, none pass all checks [LBAD26-07185: name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on",
-   "file": "2026-12-26-0908-photos-2p.pdf",
-   "number": "LBAD26-07185",
-   "page": "1",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51900923183",
-   "why": "items:FAIL: none of the invoice lines are on the page"
-  },
-  {
-   "at": "2026-12-26 09:09",
-   "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
-   "date": "2026-12-25",
-   "detail": "name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: none of the invoice lines are on the page; TRN match; searched 2 same-day invoice(s) for this customer, none pass all checks [LBAD26-07185: name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on",
-   "file": "2026-12-26-0908-photos-2p.pdf",
-   "number": "LBAD26-07184",
-   "page": "2",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51900923183",
-   "why": "items:FAIL: none of the invoice lines are on the page"
-  },
-  {
-   "at": "2026-12-26 09:13",
-   "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
-   "date": "2026-12-25",
-   "detail": "name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: none of the invoice lines are on the page; TRN match; searched 2 same-day invoice(s) for this customer, none pass all checks [LBAD26-07185: name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on",
-   "file": "2026-12-26-0911-1-WhatsApp Image 2026-12-26 at 08.45.45.pdf",
-   "number": "LBAD26-07185",
-   "page": "1",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51901270169",
-   "why": "items:FAIL: none of the invoice lines are on the page"
-  },
-  {
-   "at": "2026-12-26 09:13",
-   "customer": "SAEED AL ZAAB! GENERAL TRADING LLC",
-   "date": "2026-12-25",
-   "detail": "name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: none of the invoice lines are on the page; TRN match; searched 2 same-day invoice(s) for this customer, none pass all checks [LBAD26-07185: name:ok, date:ok, items:FAIL, trn:ok; 0/1 lines on",
-   "file": "2026-12-26-0911-1-WhatsApp Image 2026-12-26 at 08.45.45.pdf",
-   "number": "LBAD26-07184",
-   "page": "2",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51901270169",
-   "why": "items:FAIL: none of the invoice lines are on the page"
   }
  ],
  "_last_email": "2026-12-25 15:28",
@@ -179328,6 +179643,18 @@
    "held": 2,
    "pages": 2,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51901270169"
+  },
+  {
+   "already": 1,
+   "at": "2026-12-26 10:40",
+   "attached": 12,
+   "by": "sumon",
+   "files": [
+    "2026-12-26-1037-1-23DEC TO 25 DEC DN.pdf"
+   ],
+   "held": 0,
+   "pages": 13,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51910235928"
   }
  ]
 }
