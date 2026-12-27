@@ -1,71 +1,23 @@
 {
- "generated": "26 Dec 2026 14:33",
+ "generated": "27 Dec 2026 14:41",
  "window_days": 2,
- "checked_sos": 170,
- "lines": 298,
- "clean_sos": 163,
+ "checked_sos": 97,
+ "lines": 181,
+ "clean_sos": 93,
  "bad_sos": [
-  "SO25-01578",
-  "SO26-08350",
-  "SO26-08773",
-  "SO26-08965",
+  "SO26-09228",
   "SO26-09539",
   "SO26-09851"
  ],
  "problems": [
   {
-   "so": "SO25-01578",
-   "customer": "PETROCOAT TECHNICAL SERVICES LLC",
-   "item": "ULTRABOND ECO 571 2K UNITA' 10 KG",
+   "so": "SO26-09228",
+   "customer": "TOTO TRADING LLC",
+   "item": "Ultracare HD Cleaner jerrycan 1lt /1.1kg (box of 10)",
    "issue": "invoiced and shipped do not match",
-   "invoiced": "10",
-   "shipped": "1",
-   "why": "sales order updated"
-  },
-  {
-   "so": "SO26-08350",
-   "customer": "WATERLOFT LANDSCAPE & POOLS L.L.C",
-   "item": "SPPG BRIGHT WHITE 5.2 KG (A+B+C)",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "10",
-   "shipped": "7",
-   "why": "invoice LB26-20177 updated, sales order updated"
-  },
-  {
-   "so": "SO26-08773",
-   "customer": "BJORG CONSTRUCTION L.L.C",
-   "item": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "10",
+   "invoiced": "2",
    "shipped": "0",
-   "why": "invoice LB26-21476 updated, sales order updated"
-  },
-  {
-   "so": "SO26-08773",
-   "customer": "BJORG CONSTRUCTION L.L.C",
-   "item": "Ultracolor Plus 100 ALU bag 5kg (box of 4)",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "6",
-   "shipped": "0",
-   "why": "invoice LB26-21476 updated, sales order updated"
-  },
-  {
-   "so": "SO26-08965",
-   "customer": "ROYAL CONTRACTING LLC",
-   "item": "Kerapoxy 100 unit 5kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "3",
-   "shipped": "1",
-   "why": "sales order updated"
-  },
-  {
-   "so": "SO26-08965",
-   "customer": "ROYAL CONTRACTING LLC",
-   "item": "Kerapoxy Easy Design 0123 Ancient White unit 3kg",
-   "issue": "invoiced and shipped do not match",
-   "invoiced": "5",
-   "shipped": "0",
-   "why": "sales order updated"
+   "why": "invoice LB26-22675 updated, sales order updated"
   },
   {
    "so": "SO26-09539",
@@ -87,5 +39,5 @@
   }
  ],
  "alerts": [],
- "calls": 540
+ "calls": 305
 }
