@@ -147225,6 +147225,38 @@
   "resolved": "2026-12-26 10:39",
   "status": "sent"
  },
+ "LBAD25-01586": {
+  "customer": "ARABIAN AQSA BUILDING MATERIAL LLC",
+  "date": "2025-04-23",
+  "first_attached": "2026-12-28 10:10",
+  "invoice_id": "3540083000023954117",
+  "last_reminded": "",
+  "lines": {
+   "3540083000023954122": {
+    "delivered": 40.0,
+    "invoiced": 40.0,
+    "name": "ULTRACOLOR PLUS 100 ALU BOXES 4X5 K",
+    "sku": "6010045A",
+    "unreadable": 0
+   },
+   "3540083000023954124": {
+    "delivered": 16.0,
+    "invoiced": 16.0,
+    "name": "ULTRACOLOR PLUS 112 ALU BOXES 4X5",
+    "sku": "6011245A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-28 10:10",
+    "id": "2026-12-28-1010-1-Arabian -do-01586.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-28 10:10",
+  "status": "overdue"
+ },
  "LBAD26-04983": {
   "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
   "date": "2026-09-21",
@@ -180455,6 +180487,18 @@
    "held": 0,
    "pages": 6,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52221378519"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-28 10:11",
+   "attached": 1,
+   "by": "Aquib",
+   "files": [
+    "2026-12-28-1010-1-Arabian -do-01586.pdf"
+   ],
+   "held": 0,
+   "pages": 1,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52237247364"
   }
  ]
 }
