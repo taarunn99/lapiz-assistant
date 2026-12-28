@@ -147514,6 +147514,84 @@
   "resolved": "2026-11-10 10:01",
   "status": "paid"
  },
+ "LBAD26-05641": {
+  "customer": "ARABIAN AQSA BUILDING MATERIAL LLC",
+  "date": "2026-10-19",
+  "first_attached": "2026-12-28 16:41",
+  "invoice_id": "3540083000056090056",
+  "last_reminded": "",
+  "lines": {
+   "3540083000056090063": {
+    "delivered": 126.0,
+    "invoiced": 126.0,
+    "name": "Kerabond T Grey bag 25kg",
+    "sku": "2225",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-28 16:41",
+    "id": "2026-12-28-1639-1-Document_2026-12-28_163821.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-28 16:41",
+  "status": "overdue"
+ },
+ "LBAD26-05645": {
+  "customer": "ARABIAN AQSA BUILDING MATERIAL LLC",
+  "date": "2026-10-19",
+  "first_attached": "2026-12-28 16:41",
+  "invoice_id": "3540083000056090586",
+  "last_reminded": "",
+  "lines": {
+   "3540083000056090593": {
+    "delivered": 16.0,
+    "invoiced": 16.0,
+    "name": "Ultracolor Plus 152 ALU bag 5kg (box of 4)",
+    "sku": "6015245A",
+    "unreadable": 0
+   },
+   "3540083000056090595": {
+    "delivered": 16.0,
+    "invoiced": 16.0,
+    "name": "Ultracolor Plus 100 ALU bag 5kg (box of 4)",
+    "sku": "6010045A",
+    "unreadable": 0
+   },
+   "3540083000056090596": {
+    "delivered": 16.0,
+    "invoiced": 8.0,
+    "name": "Ultracolor Plus 112 ALU bag 5kg (box of 4)",
+    "sku": "6011245A",
+    "unreadable": 0
+   },
+   "3540083000056090597": {
+    "delivered": 8.0,
+    "invoiced": 8.0,
+    "name": "Ultracolor Plus 141 ALU bag 5kg (box of 4)",
+    "sku": "6014145A",
+    "unreadable": 0
+   },
+   "3540083000056090598": {
+    "delivered": 8.0,
+    "invoiced": 8.0,
+    "name": "Ultracolor Plus 169 ALU bag 5kg (box of 4)",
+    "sku": "60016945A",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-28 16:41",
+    "id": "2026-12-28-1639-1-Document_2026-12-28_163821.pdf|2"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-28 16:41",
+  "status": "overdue"
+ },
  "LBAD26-05650": {
   "customer": "SAEED AL ZAABI BUILDING MATERIAL TRADING LLC M 13",
   "date": "2026-10-19",
@@ -180611,6 +180689,18 @@
    "held": 0,
    "pages": 4,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52237261854"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-28 16:42",
+   "attached": 2,
+   "by": "Aquib",
+   "files": [
+    "2026-12-28-1639-1-Document_2026-12-28_163821.pdf"
+   ],
+   "held": 0,
+   "pages": 2,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52296785760"
   }
  ]
 }
