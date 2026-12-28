@@ -147257,6 +147257,106 @@
   "resolved": "2026-12-28 10:10",
   "status": "overdue"
  },
+ "LBAD25-01976": {
+  "customer": "ARABIAN AQSA BUILDING MATERIAL LLC",
+  "date": "2025-05-21",
+  "first_attached": "2026-12-28 10:11",
+  "invoice_id": "3540083000025465031",
+  "last_reminded": "",
+  "lines": {
+   "3540083000025465045": {
+    "delivered": 189.0,
+    "invoiced": 189.0,
+    "name": "KERASET GREY BAGS NEW 25 KG",
+    "sku": "128125",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-28 10:11",
+    "id": "2026-12-28-1010-2-ARABIAN AQSA -DO.pdf|1"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-28 10:11",
+  "status": "overdue"
+ },
+ "LBAD25-04417": {
+  "customer": "ARABIAN AQSA BUILDING MATERIAL LLC",
+  "date": "2025-10-10",
+  "first_attached": "2026-12-28 10:11",
+  "invoice_id": "3540083000033653984",
+  "last_reminded": "",
+  "lines": {
+   "3540083000033653993": {
+    "delivered": 50.0,
+    "invoiced": 50.0,
+    "name": "Ultraplan Eco 20 bag 23kg",
+    "sku": "1491523",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-28 10:11",
+    "id": "2026-12-28-1010-2-ARABIAN AQSA -DO.pdf|2"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-28 10:11",
+  "status": "overdue"
+ },
+ "LBAD26-00790": {
+  "customer": "ARABIAN AQSA BUILDING MATERIAL LLC",
+  "date": "2026-02-15",
+  "first_attached": "2026-12-28 10:11",
+  "invoice_id": "3540083000041083187",
+  "last_reminded": "",
+  "lines": {
+   "3540083000041083192": {
+    "delivered": 126.0,
+    "invoiced": 126.0,
+    "name": "Ultraplan Eco 20 bag 23kg",
+    "sku": "1491523",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-28 10:11",
+    "id": "2026-12-28-1010-2-ARABIAN AQSA -DO.pdf|3"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-28 10:11",
+  "status": "overdue"
+ },
+ "LBAD26-02717": {
+  "customer": "ARABIAN AQSA BUILDING MATERIAL LLC",
+  "date": "2026-06-10",
+  "first_attached": "2026-12-28 10:11",
+  "invoice_id": "3540083000048359431",
+  "last_reminded": "",
+  "lines": {
+   "3540083000048359438": {
+    "delivered": 4.0,
+    "invoiced": 4.0,
+    "name": "MAPELASTIC SMART /A+B BAGS 30 KG",
+    "sku": "A:167730(20.0kg)+B:168730(10.0kg)",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-28 10:11",
+    "id": "2026-12-28-1010-2-ARABIAN AQSA -DO.pdf|4"
+   }
+  ],
+  "org": "791250515",
+  "resolved": "2026-12-28 10:11",
+  "status": "overdue"
+ },
  "LBAD26-04983": {
   "customer": "SAEED AL ZAABI GENERAL TRADING LLC",
   "date": "2026-09-21",
@@ -180499,6 +180599,18 @@
    "held": 0,
    "pages": 1,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52237247364"
+  },
+  {
+   "already": 0,
+   "at": "2026-12-28 10:12",
+   "attached": 4,
+   "by": "Aquib",
+   "files": [
+    "2026-12-28-1010-2-ARABIAN AQSA -DO.pdf"
+   ],
+   "held": 0,
+   "pages": 4,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52237261854"
   }
  ]
 }
