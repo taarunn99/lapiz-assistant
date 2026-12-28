@@ -177346,30 +177346,6 @@
  ],
  "_held": [
   {
-   "at": "2026-11-27 09:53",
-   "customer": "LAZO BUILDING CONTRACTING L.L.C .",
-   "date": "2026-11-26",
-   "detail": "name:FAIL, date:ok, items:ok, trn:ok; 1/1 lines on page; TRN match; searched 4 same-day invoice(s) for this customer, none pass all checks [LB26-22563: name:ok, date:ok, items:FAIL, trn:FAIL; 0/1 lines on page; 1 line(s) not on this note (pending); ITEM MISMATCH: page has item rows that are not on t",
-   "file": "2026-11-27-0945-1-26 NOV 2026 DN.pdf",
-   "number": "LB26-22603",
-   "page": "21",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/45947680547",
-   "why": "name:FAIL: page has item rows that are not on this invoice: SKU 103510"
-  },
-  {
-   "at": "2026-11-27 17:44",
-   "customer": "TERRAGIO CONTRACTING AND GENERAL MAINTENANCE -L.L.C- S.",
-   "date": "2026-11-27",
-   "detail": "name:FAIL, date:ok, items:ok; 1/1 lines on page; TRN not checked; searched 1 same-day invoice(s) for this customer, none pass all checks; second read at 300 dpi did not match either",
-   "file": "2026-11-27-1742-1-27-11-dn.pdf",
-   "number": "LBAD26-06586",
-   "page": "6",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46009462328",
-   "why": "name:FAIL: name on page does not match the invoice's customer"
-  },
-  {
    "at": "2026-11-30 09:13",
    "customer": "PURE VISTA TECHNICAL SERVICES",
    "date": "",
@@ -180467,6 +180443,18 @@
    "held": 0,
    "pages": 32,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/51956295173"
+  },
+  {
+   "already": 6,
+   "at": "2026-12-28 08:05",
+   "attached": 0,
+   "by": "Aquib",
+   "files": [
+    "2026-12-28-0804-1-Mahammad Samsheer Abubakkar_202612261514.pdf"
+   ],
+   "held": 0,
+   "pages": 6,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52221378519"
   }
  ]
 }
