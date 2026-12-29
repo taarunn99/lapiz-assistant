@@ -1,23 +1,43 @@
 {
- "generated": "28 Dec 2026 16:21",
+ "generated": "29 Dec 2026 15:34",
  "window_days": 2,
- "checked_sos": 76,
- "lines": 153,
- "clean_sos": 73,
+ "checked_sos": 177,
+ "lines": 367,
+ "clean_sos": 171,
  "bad_sos": [
-  "SO26-09228"
+  "SO26-05382",
+  "SO26-09539",
+  "SO26-09783"
  ],
  "problems": [
   {
-   "so": "SO26-09228",
-   "customer": "TOTO TRADING LLC",
-   "item": "Ultracare HD Cleaner jerrycan 1lt /1.1kg (box of 10)",
+   "so": "SO26-05382",
+   "customer": "DAR AL SALAM BUILDING MATERIAL TRADING LLC",
+   "item": "Ultracolor Plus 136 ALU bag 5kg (box of 4)",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "8",
+   "shipped": "0",
+   "why": "invoice LB26-13711 updated"
+  },
+  {
+   "so": "SO26-09539",
+   "customer": "GOLDEN LINK CONTRACTING & DECORATION LLC",
+   "item": "Kerapoxy 100 unit 5kg",
    "issue": "invoiced and shipped do not match",
    "invoiced": "2",
    "shipped": "0",
-   "why": "invoice LB26-22675 updated, sales order updated"
+   "why": "invoice LB26-23575 updated, sales order updated"
+  },
+  {
+   "so": "SO26-09783",
+   "customer": "ONYX LINE BUILDING CONTRACTING L.L.C",
+   "item": "Kerabond T Grey bag 25kg",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "50",
+   "shipped": "0",
+   "why": "invoice LB26-24755 updated, sales order updated"
   }
  ],
  "alerts": [],
- "calls": 236
+ "calls": 659
 }
