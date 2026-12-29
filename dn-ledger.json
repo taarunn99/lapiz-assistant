@@ -147688,6 +147688,52 @@
   "resolved": "",
   "status": "paid"
  },
+ "LB26-24524": {
+  "customer": "ECOLUXE TECHNICAL SERVICES CO. L.L.C",
+  "date": "2026-12-24",
+  "first_attached": "2026-12-29 14:36",
+  "invoice_id": "2305879000158950293",
+  "last_reminded": "",
+  "lines": {
+   "2305879000158950294": {
+    "delivered": 500.0,
+    "invoiced": 500.0,
+    "name": "Adesilex P9 Grey bag 25kg",
+    "sku": "6125",
+    "unreadable": 0
+   },
+   "2305879000159087430": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "LINEAR SPACER 2MM",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000159087431": {
+    "delivered": 10.0,
+    "invoiced": 2.0,
+    "name": "LINEAR SPACER WEDGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000159087432": {
+    "delivered": 2.0,
+    "invoiced": 2.0,
+    "name": "BIHUI CROSS TYPE TILE SPACERS 2MM, 250PCS PER BAG 2x28x3MM",
+    "sku": "TSC2250",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:36",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|11"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:36",
+  "status": "paid"
+ },
  "LB26-24525": {
   "customer": "IKSAA INTERIOR DECORATION LLC",
   "date": "2026-12-24",
@@ -152000,6 +152046,38 @@
   "resolved": "2026-12-29 09:31",
   "status": "paid"
  },
+ "LB26-24678": {
+  "customer": "ARTEMODE TECHNICAL SERVICES",
+  "date": "2026-12-26",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159153580",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159153585": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000159153589": {
+    "delivered": 60.0,
+    "invoiced": 60.0,
+    "name": "H40 Icon Grey 25kg",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|7"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:35",
+  "status": "sent"
+ },
  "LB26-24679": {
   "customer": "ATLAS AL HAYAT TECHNICAL SERVICES EST.",
   "date": "2026-12-26",
@@ -152199,6 +152277,31 @@
   "resolved": "2026-12-29 09:31",
   "status": "paid"
  },
+ "LB26-24685": {
+  "customer": "YADRAM TILES FIXING (L.L.C)",
+  "date": "2026-12-26",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159153823",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159153828": {
+    "delivered": 252.0,
+    "invoiced": 252.0,
+    "name": "Ultraplan Contract bag 25kg",
+    "sku": "1493225",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|10"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:35",
+  "status": "sent"
+ },
  "LB26-24686": {
   "customer": "IDEAL FLOORING LLC",
   "date": "2026-12-26",
@@ -152279,6 +152382,63 @@
   ],
   "org": "719219457",
   "resolved": "2026-12-29 09:31",
+  "status": "sent"
+ },
+ "LB26-24689": {
+  "customer": "Focus Tech LLC",
+  "date": "2026-12-26",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159153966",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159153970": {
+    "delivered": 120.0,
+    "invoiced": 120.0,
+    "name": "Vetoblock Mortar AAC 50KG",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000159153971": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|8"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:35",
+  "status": "overdue"
+ },
+ "LB26-24690": {
+  "customer": "YADRAM TILES FIXING (L.L.C)",
+  "date": "2026-12-26",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159217060",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159217065": {
+    "delivered": 252.0,
+    "invoiced": 252.0,
+    "name": "Ultraplan Contract bag 25kg",
+    "sku": "1493225",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|9"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:35",
   "status": "sent"
  },
  "LB26-24691": {
@@ -152787,6 +152947,52 @@
   "resolved": "2026-12-29 09:29",
   "status": "paid"
  },
+ "LB26-24710": {
+  "customer": "Vision catalyst construction LLC",
+  "date": "2026-12-26",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159217418",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159217422": {
+    "delivered": 80.0,
+    "invoiced": 80.0,
+    "name": "Mapegrout ME05 bag 25kg",
+    "sku": "1501425",
+    "unreadable": 0
+   },
+   "2305879000159217423": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "Mapeflex AC4 White crt 310ml (box of 12)",
+    "sku": "4PX010043",
+    "unreadable": 0
+   },
+   "2305879000159217424": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   },
+   "2305879000159217428": {
+    "delivered": 0.0,
+    "invoiced": 5.0,
+    "name": "",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|6"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "",
+  "status": "paid"
+ },
  "LB26-24711": {
   "customer": "SAIKS TECHNICAL SERVICES CO. L.L.C",
   "date": "2026-12-26",
@@ -152883,6 +153089,31 @@
   "resolved": "2026-12-29 09:29",
   "status": "paid"
  },
+ "LB26-24714": {
+  "customer": "TRAVERTINE ART MARBLE TRADING L.L.C S.P",
+  "date": "2026-12-28",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159245029",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159245034": {
+    "delivered": 200.0,
+    "invoiced": 200.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|3"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:35",
+  "status": "paid"
+ },
  "LB26-24715": {
   "customer": "MANOJ KUMAWAT",
   "date": "2026-12-28",
@@ -152933,6 +153164,31 @@
   "resolved": "2026-12-29 09:34",
   "status": "overdue"
  },
+ "LB26-24717": {
+  "customer": "JC MACLEAN INTERNATIONAL FZCO",
+  "date": "2026-12-28",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159245183",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159245187": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Kerabond Plus White bag 25kg",
+    "sku": "3625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|5"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:35",
+  "status": "sent"
+ },
  "LB26-24718": {
   "customer": "FIVE STONE CONSTRUCTION",
   "date": "2026-12-28",
@@ -152957,6 +153213,31 @@
   "org": "719219457",
   "resolved": "2026-12-29 09:34",
   "status": "paid"
+ },
+ "LB26-24719": {
+  "customer": "YADRAM TILES FIXING (L.L.C)",
+  "date": "2026-12-28",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159245276",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159245281": {
+    "delivered": 189.0,
+    "invoiced": 189.0,
+    "name": "Ultraplan Contract bag 25kg",
+    "sku": "1493225",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|4"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:35",
+  "status": "sent"
  },
  "LB26-24720": {
   "customer": "BLUE BOX INTERIORS LLC",
@@ -153082,6 +153363,38 @@
   "org": "719219457",
   "resolved": "2026-12-29 09:33",
   "status": "paid"
+ },
+ "LB26-24725": {
+  "customer": "SUPER NAS BUILDING MATERIALS - L.L.C - S.P.C",
+  "date": "2026-12-28",
+  "first_attached": "2026-12-29 14:35",
+  "invoice_id": "2305879000159245606",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159245611": {
+    "delivered": 200.0,
+    "invoiced": 200.0,
+    "name": "Kerabond T White bag 25kg",
+    "sku": "1225",
+    "unreadable": 0
+   },
+   "2305879000159245612": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-29 14:35",
+    "id": "2026-12-29-1434-1-26dec to 28dec dn.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-29 14:35",
+  "status": "overdue"
  },
  "LB26-24726": {
   "customer": "Flexible Home Interior Decoration LLC",
@@ -189183,6 +189496,18 @@
    "held": 0,
    "pages": 87,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52456457620"
+  },
+  {
+   "already": 1,
+   "at": "2026-12-29 14:37",
+   "attached": 10,
+   "by": "sumon",
+   "files": [
+    "2026-12-29-1434-1-26dec to 28dec dn.pdf"
+   ],
+   "held": 0,
+   "pages": 11,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52502121084"
   }
  ]
 }
