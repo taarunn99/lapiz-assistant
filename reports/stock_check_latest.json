@@ -1,11 +1,12 @@
 {
- "generated": "29 Dec 2026 15:34",
+ "generated": "30 Dec 2026 15:12",
  "window_days": 2,
- "checked_sos": 177,
- "lines": 367,
- "clean_sos": 171,
+ "checked_sos": 222,
+ "lines": 425,
+ "clean_sos": 213,
  "bad_sos": [
   "SO26-05382",
+  "SO26-08549",
   "SO26-09539",
   "SO26-09783"
  ],
@@ -18,6 +19,60 @@
    "invoiced": "8",
    "shipped": "0",
    "why": "invoice LB26-13711 updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM Dulux Wall Primer Plast 18L",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-21005 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM DULUX TRADE MATT OFF WHITE 20KG",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-21005 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "Primer SN A+B 20 KG",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-21005 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "DM Dulux Stucco Plast 3.6L",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "1",
+   "shipped": "0",
+   "why": "invoice LB26-21005 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "9\"x1.75\" Cage Refill - Polyester Blue (10mm pile) - Roll Roy",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "0",
+   "why": "invoice LB26-21005 updated, sales order updated"
+  },
+  {
+   "so": "SO26-08549",
+   "customer": "EXCLUSIVE SWIMMING POOLS",
+   "item": "9\"x1.75\" Cage Frame - Roll Roy",
+   "issue": "invoiced and shipped do not match",
+   "invoiced": "3",
+   "shipped": "0",
+   "why": "invoice LB26-21005 updated, sales order updated"
   },
   {
    "so": "SO26-09539",
@@ -38,6 +93,12 @@
    "why": "invoice LB26-24755 updated, sales order updated"
   }
  ],
- "alerts": [],
- "calls": 659
+ "alerts": [
+  {
+   "so": "SO26-08549",
+   "text": "LB-STOCKSYNC ALERT (LB26-20858 void): sales return create failed: The quantity returned cannot be more than the quantity ordered/shipped.",
+   "when": "2026-10-30"
+  }
+ ],
+ "calls": 848
 }
