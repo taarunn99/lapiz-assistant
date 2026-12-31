@@ -150405,6 +150405,38 @@
   "resolved": "2026-12-29 09:28",
   "status": "overdue"
  },
+ "LB26-24622": {
+  "customer": "GLOBAL CLASSIC BUILDINGS MATERIAL TRADING - L.L.C - S.P.C",
+  "date": "2026-12-26",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159153019",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159153024": {
+    "delivered": 0.0,
+    "invoiced": 70.0,
+    "name": "Pragma easy Grey 20kg",
+    "sku": "",
+    "unreadable": 1
+   },
+   "2305879000159153109": {
+    "delivered": 0.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 1
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|8,9"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
+  "status": "overdue"
+ },
  "LB26-24623": {
   "customer": "MADAN KUMAR TECHNICAL WORKS L.L.C",
   "date": "2026-12-26",
@@ -155042,6 +155074,38 @@
   "resolved": "2026-12-29 09:29",
   "status": "sent"
  },
+ "LB26-24788": {
+  "customer": "GREEN ART LANDCCAPE GARDENING L L C",
+  "date": "2026-12-28",
+  "first_attached": "2026-12-31 10:51",
+  "invoice_id": "2305879000159305703",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159305708": {
+    "delivered": 25.0,
+    "invoiced": 25.0,
+    "name": "Keraflex White bag 25kg",
+    "sku": "119525",
+    "unreadable": 0
+   },
+   "2305879000159305709": {
+    "delivered": 1.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:51",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|14"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:51",
+  "status": "paid"
+ },
  "LB26-24790": {
   "customer": "Dr.Hodah",
   "date": "2026-12-28",
@@ -155333,6 +155397,31 @@
   "org": "719219457",
   "resolved": "2026-12-31 09:22",
   "status": "sent"
+ },
+ "LB26-24802": {
+  "customer": "GLOBAL CLASSIC BUILDINGS MATERIAL TRADING - L.L.C - S.P.C",
+  "date": "2026-12-29",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159347064",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159347072": {
+    "delivered": 20.5,
+    "invoiced": 20.0,
+    "name": "ZQAN/10 BLACK ANOD. ALU. CM270",
+    "sku": "89206",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|12"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
+  "status": "overdue"
  },
  "LB26-24803": {
   "customer": "MADAN KUMAR TECHNICAL WORKS L.L.C",
@@ -156566,6 +156655,66 @@
   "resolved": "2026-12-31 09:19",
   "status": "sent"
  },
+ "LB26-24846": {
+  "customer": "DAR AL SALAM BUILDING MATERIAL TRADING LLC",
+  "date": "2026-12-29",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159421081",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159421085": {
+    "delivered": 8.0,
+    "invoiced": 8.0,
+    "name": "Ultracolor Plus 110 ALU bag 5kg (box of 4)",
+    "sku": "6011045A",
+    "unreadable": 0
+   },
+   "2305879000159421086": {
+    "delivered": 8.0,
+    "invoiced": 8.0,
+    "name": "Ultracolor Plus 135 ALU bag 5kg (box of 4)",
+    "sku": "6013545A",
+    "unreadable": 0
+   },
+   "2305879000159421087": {
+    "delivered": 126.0,
+    "invoiced": 126.0,
+    "name": "Kerabond T White bag 25kg",
+    "sku": "1225",
+    "unreadable": 0
+   },
+   "2305879000159421088": {
+    "delivered": 126.0,
+    "invoiced": 126.0,
+    "name": "Keraflex Maxi S1 (N) Zero Grey bag 25kg",
+    "sku": "1193625",
+    "unreadable": 0
+   },
+   "2305879000159421089": {
+    "delivered": 5.0,
+    "invoiced": 5.0,
+    "name": "Kerapoxy Adhesive White unit 10kg",
+    "sku": "2511310",
+    "unreadable": 0
+   },
+   "2305879000159421090": {
+    "delivered": 126.0,
+    "invoiced": 189.0,
+    "name": "Keraflex Maxi S1 (N) Zero White bag 25kg",
+    "sku": "1198625",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|10"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "",
+  "status": "sent"
+ },
  "LB26-24847": {
   "customer": "DMDC CONTRACTING LLC",
   "date": "2026-12-29",
@@ -156615,6 +156764,38 @@
   "org": "719219457",
   "resolved": "2026-12-31 09:18",
   "status": "paid"
+ },
+ "LB26-24849": {
+  "customer": "GLOBAL CLASSIC BUILDINGS MATERIAL TRADING - L.L.C - S.P.C",
+  "date": "2026-12-29",
+  "first_attached": "2026-12-31 10:51",
+  "invoice_id": "2305879000159421295",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159421300": {
+    "delivered": 63.0,
+    "invoiced": 63.0,
+    "name": "Keraflex White bag 25kg",
+    "sku": "119525",
+    "unreadable": 0
+   },
+   "2305879000159421301": {
+    "delivered": 0.0,
+    "invoiced": 1.0,
+    "name": "DELIVERY CHARGE",
+    "sku": "",
+    "unreadable": 1
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:51",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|13"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:51",
+  "status": "overdue"
  },
  "LB26-24850": {
   "customer": "H.NI TECHNICAL SERVICES CO.",
@@ -156939,6 +157120,31 @@
   "org": "719219457",
   "resolved": "2026-12-31 09:17",
   "status": "paid"
+ },
+ "LB26-24864": {
+  "customer": "SHOPFIT INTERIOR LLC",
+  "date": "2026-12-29",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159439088",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159439095": {
+    "delivered": 200.0,
+    "invoiced": 200.0,
+    "name": "100/70 Silver anodised aluminium 70 mm x 200 cm",
+    "sku": "78279",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|11"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
+  "status": "overdue"
  },
  "LB26-24865": {
   "customer": "DESERT DUNES BUILDING MATERIALS LLC",
@@ -157404,6 +157610,31 @@
   "resolved": "2026-12-31 09:22",
   "status": "sent"
  },
+ "LB26-24887": {
+  "customer": "DAR AL SALAM BUILDING MATERIAL TRADING LLC",
+  "date": "2026-12-30",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159446136",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159446140": {
+    "delivered": 189.0,
+    "invoiced": 189.0,
+    "name": "Adesilex P7 Grey bag 25kg",
+    "sku": "2182125",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|6"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
+  "status": "sent"
+ },
  "LB26-24888": {
   "customer": "FITOUT HABITAT INTERIOR DECORATION L.L.C",
   "date": "2026-12-30",
@@ -157435,6 +157666,38 @@
   "org": "719219457",
   "resolved": "2026-12-31 09:22",
   "status": "paid"
+ },
+ "LB26-24889": {
+  "customer": "DESERT DELIGHT IRRIGATION EQUIPMENT TRADING LLC",
+  "date": "2026-12-30",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159446246",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159446248": {
+    "delivered": 189.0,
+    "invoiced": 189.0,
+    "name": "Kerabond T White bag 25kg",
+    "sku": "1225",
+    "unreadable": 0
+   },
+   "2305879000159446249": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "Kerapoxy Easy Design 0123 Ancient White unit 3kg",
+    "sku": "5KB012303",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|7"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
+  "status": "sent"
  },
  "LB26-24891": {
   "customer": "LAPIZ BLUE GENERAL TRADING LLC - ABU DHABI",
@@ -157846,6 +158109,38 @@
   "resolved": "2026-12-31 09:21",
   "status": "sent"
  },
+ "LB26-24906": {
+  "customer": "ALEC ENGINEERING AND CONTRACTING LLC",
+  "date": "2026-12-30",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159446594",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159446599": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "DM Dulux Stucco Plast White\u00a030Kg",
+    "sku": "6458183",
+    "unreadable": 0
+   },
+   "2305879000159446603": {
+    "delivered": 10.0,
+    "invoiced": 10.0,
+    "name": "DS AMBIANCE MATT BASE A 16.5 L",
+    "sku": "5301795",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|5"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
+  "status": "sent"
+ },
  "LB26-24907": {
   "customer": "AQUAMATE CONTRACTING L.L.C.",
   "date": "2026-12-30",
@@ -158066,6 +158361,31 @@
   "org": "719219457",
   "resolved": "2026-12-31 09:20",
   "status": "sent"
+ },
+ "LB26-24915": {
+  "customer": "AL WASIL SANITARY & ELECT. WARE TR. LLC.",
+  "date": "2026-12-30",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159446853",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159446857": {
+    "delivered": 100.0,
+    "invoiced": 100.0,
+    "name": "Adesilex PG4 unit 6kg",
+    "sku": "48707",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|3"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
+  "status": "overdue"
  },
  "LB26-24916": {
   "customer": "RAIHAN AL MADEENA BUILDING MATERIALS TRADING LLC",
@@ -159085,6 +159405,38 @@
   ],
   "org": "719219457",
   "resolved": "2026-12-31 09:18",
+  "status": "sent"
+ },
+ "LB26-24951": {
+  "customer": "GRANI MARMO CLASSIC LLC",
+  "date": "2026-12-30",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159507219",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159507223": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "Keralastic T White unit 10kg",
+    "sku": "103510",
+    "unreadable": 0
+   },
+   "2305879000159507224": {
+    "delivered": 20.0,
+    "invoiced": 20.0,
+    "name": "Kerapoxy Adhesive White unit 10kg",
+    "sku": "2511310",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|1"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
   "status": "sent"
  },
  "LB26-24952": {
@@ -192250,6 +192602,31 @@
   "resolved": "2026-12-24 08:51",
   "status": "overdue"
  },
+ "LBSJ26-02279": {
+  "customer": "PRAKASH SAHOO BUILDING MATERIALS TRADING LLC",
+  "date": "2026-12-30",
+  "first_attached": "2026-12-31 10:50",
+  "invoice_id": "2305879000159446944",
+  "last_reminded": "",
+  "lines": {
+   "2305879000159446948": {
+    "delivered": 27.0,
+    "invoiced": 27.0,
+    "name": "Kerapoxy 111 unit 5kg",
+    "sku": "4511105",
+    "unreadable": 0
+   }
+  },
+  "notes": [
+   {
+    "at": "2026-12-31 10:50",
+    "id": "2026-12-31-1049-1-28 dec to 30 dec dn.pdf|2"
+   }
+  ],
+  "org": "719219457",
+  "resolved": "2026-12-31 10:50",
+  "status": "overdue"
+ },
  "_cn_attached": [
   "CN26-00454",
   "CN26-00477",
@@ -195556,6 +195933,18 @@
    "held": 0,
    "pages": 74,
    "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52907132617"
+  },
+  {
+   "already": 1,
+   "at": "2026-12-31 10:52",
+   "attached": 12,
+   "by": "sumon",
+   "files": [
+    "2026-12-31-1049-1-28 dec to 30 dec dn.pdf"
+   ],
+   "held": 0,
+   "pages": 15,
+   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/52918629925"
   }
  ]
 }
