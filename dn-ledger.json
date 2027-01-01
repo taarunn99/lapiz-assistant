@@ -122153,7 +122153,7 @@
   "date": "2026-12-08",
   "first_attached": "2026-12-14 11:10",
   "invoice_id": "2305879000157430591",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000157430596": {
     "delivered": 6.0,
@@ -124737,7 +124737,7 @@
   "date": "2026-12-10",
   "first_attached": "2026-12-14 11:08",
   "invoice_id": "2305879000157641801",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000157641805": {
     "delivered": 134.0,
@@ -125467,7 +125467,7 @@
   "date": "2026-12-10",
   "first_attached": "2026-12-14 11:10",
   "invoice_id": "2305879000157689484",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000157689488": {
     "delivered": 10.0,
@@ -125605,7 +125605,7 @@
   "date": "2026-12-10",
   "first_attached": "2026-12-14 11:08",
   "invoice_id": "2305879000157689675",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000157689679": {
     "delivered": 20.0,
@@ -130699,7 +130699,7 @@
   "date": "2026-12-12",
   "first_attached": "2026-12-14 11:07",
   "invoice_id": "2305879000157879369",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000157879373": {
     "delivered": 5.0,
@@ -131000,7 +131000,7 @@
   "date": "2026-12-12",
   "first_attached": "2026-12-14 11:07",
   "invoice_id": "2305879000157879704",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000157879705": {
     "delivered": 252.0,
@@ -133212,7 +133212,7 @@
   "date": "2026-12-14",
   "first_attached": "2026-12-16 09:23",
   "invoice_id": "2305879000158024322",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000158024323": {
     "delivered": 1.0,
@@ -136734,7 +136734,7 @@
   "date": "2026-12-15",
   "first_attached": "2026-12-16 09:22",
   "invoice_id": "2305879000158110811",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000158110815": {
     "delivered": 4.0,
@@ -136969,7 +136969,7 @@
   "date": "2026-12-15",
   "first_attached": "2026-12-16 09:22",
   "invoice_id": "2305879000158116074",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000158116078": {
     "delivered": 1.0,
@@ -142922,7 +142922,7 @@
   "date": "2026-12-22",
   "first_attached": "2026-12-24 08:51",
   "invoice_id": "2305879000158612838",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000158612839": {
     "delivered": 1.0,
@@ -144672,7 +144672,7 @@
   "date": "2026-12-22",
   "first_attached": "2026-12-24 08:47",
   "invoice_id": "2305879000158747684",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000158747688": {
     "delivered": 2.0,
@@ -145658,7 +145658,7 @@
   "date": "2026-12-23",
   "first_attached": "2026-12-24 08:49",
   "invoice_id": "2305879000158840686",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000158840687": {
     "delivered": 10.0,
@@ -147565,7 +147565,7 @@
   "date": "2026-12-24",
   "first_attached": "2026-12-26 10:38",
   "invoice_id": "2305879000158916239",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000158916245": {
     "delivered": 0.0,
@@ -156052,7 +156052,7 @@
   "date": "2026-12-29",
   "first_attached": "2026-12-30 17:54",
   "invoice_id": "2305879000159347675",
-  "last_reminded": "",
+  "last_reminded": "2027-01-01",
   "lines": {
    "2305879000159347677": {
     "delivered": 126.0,
@@ -179920,7 +179920,7 @@
   "date": "2026-12-14",
   "first_attached": "2026-12-14 17:51",
   "invoice_id": "3540083000060789026",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000060789033": {
     "delivered": 0.0,
@@ -179970,7 +179970,7 @@
   "date": "2026-12-14",
   "first_attached": "2026-12-14 17:51",
   "invoice_id": "3540083000060789115",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000060789122": {
     "delivered": 0.0,
@@ -180073,7 +180073,7 @@
   "date": "2026-12-14",
   "first_attached": "2026-12-14 17:51",
   "invoice_id": "3540083000060789430",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000060789435": {
     "delivered": 10.0,
@@ -180205,7 +180205,7 @@
   "date": "2026-12-14",
   "first_attached": "2026-12-14 17:50",
   "invoice_id": "3540083000060838221",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000060838229": {
     "delivered": 10.0,
@@ -180344,7 +180344,7 @@
   "date": "2026-12-14",
   "first_attached": "2026-12-14 17:50",
   "invoice_id": "3540083000060838808",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000060838815": {
     "delivered": 52.0,
@@ -180401,7 +180401,7 @@
   "date": "2026-12-14",
   "first_attached": "2026-12-14 17:50",
   "invoice_id": "3540083000060838951",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000060838952": {
     "delivered": 0.0,
@@ -181164,7 +181164,7 @@
   "date": "2026-12-15",
   "first_attached": "2026-12-16 08:02",
   "invoice_id": "3540083000060920858",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000060920865": {
     "delivered": 0.0,
@@ -181923,7 +181923,7 @@
   "date": "2026-12-16",
   "first_attached": "2026-12-16 17:45",
   "invoice_id": "3540083000060989584",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000060989589": {
     "delivered": 0.0,
@@ -187024,7 +187024,7 @@
   "date": "2026-12-24",
   "first_attached": "2026-12-24 17:34",
   "invoice_id": "3540083000061486238",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061486245": {
     "delivered": 1.0,
@@ -187056,7 +187056,7 @@
   "date": "2026-12-24",
   "first_attached": "2026-12-24 17:34",
   "invoice_id": "3540083000061486373",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061486380": {
     "delivered": 0.0,
@@ -187729,7 +187729,7 @@
   "date": "2026-12-24",
   "first_attached": "2026-12-24 17:33",
   "invoice_id": "3540083000061543393",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061543401": {
     "delivered": 26.0,
@@ -188764,7 +188764,7 @@
   "date": "2026-12-26",
   "first_attached": "2026-12-26 17:47",
   "invoice_id": "3540083000061691079",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061691086": {
     "delivered": 69.0,
@@ -189031,7 +189031,7 @@
   "date": "2026-12-26",
   "first_attached": "2026-12-26 17:47",
   "invoice_id": "3540083000061691724",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061691731": {
     "delivered": 26.0,
@@ -189138,7 +189138,7 @@
   "date": "2026-12-26",
   "first_attached": "2026-12-26 17:46",
   "invoice_id": "3540083000061732140",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061732141": {
     "delivered": 26.0,
@@ -189669,7 +189669,7 @@
   "date": "2026-12-28",
   "first_attached": "2026-12-28 17:50",
   "invoice_id": "3540083000061760715",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061760722": {
     "delivered": 2.0,
@@ -189694,7 +189694,7 @@
   "date": "2026-12-28",
   "first_attached": "2026-12-28 17:50",
   "invoice_id": "3540083000061760786",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061760787": {
     "delivered": 8.0,
@@ -189797,7 +189797,7 @@
   "date": "2026-12-28",
   "first_attached": "2026-12-28 17:50",
   "invoice_id": "3540083000061803019",
-  "last_reminded": "2026-12-30",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061803027": {
     "delivered": 1.0,
@@ -191036,7 +191036,7 @@
   "date": "2026-12-30",
   "first_attached": "2026-12-30 17:54",
   "invoice_id": "3540083000061914051",
-  "last_reminded": "",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061914058": {
     "delivered": 63.0,
@@ -191182,7 +191182,7 @@
   "date": "2026-12-30",
   "first_attached": "2026-12-30 17:56",
   "invoice_id": "3540083000061914548",
-  "last_reminded": "",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061914555": {
     "delivered": 152.0,
@@ -191282,7 +191282,7 @@
   "date": "2026-12-30",
   "first_attached": "2026-12-30 17:55",
   "invoice_id": "3540083000061914928",
-  "last_reminded": "",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061914935": {
     "delivered": 63.0,
@@ -191346,7 +191346,7 @@
   "date": "2026-12-30",
   "first_attached": "2026-12-30 17:56",
   "invoice_id": "3540083000061961265",
-  "last_reminded": "",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061961272": {
     "delivered": 26.0,
@@ -191866,7 +191866,7 @@
   "date": "2026-12-30",
   "first_attached": "2026-12-30 17:54",
   "invoice_id": "3540083000061909924",
-  "last_reminded": "",
+  "last_reminded": "2027-01-01",
   "lines": {
    "3540083000061909931": {
     "delivered": 5.0,
@@ -193194,18 +193194,6 @@
  ],
  "_held": [
   {
-   "at": "2026-12-01 13:32",
-   "customer": "",
-   "date": "",
-   "detail": "; second read at 300 dpi did not match either",
-   "file": "2026-12-01-1331-1-Document_261201_100255.pdf",
-   "number": "",
-   "page": "1",
-   "pdf": "",
-   "url": "https://github.com/taarunn99/lapiz-assistant/actions/runs/46617349024",
-   "why": "number not readable"
-  },
-  {
    "at": "2026-12-05 09:13",
    "customer": "SWATLINTERIOR DECORATION LLC",
    "date": "2026-12-04",
@@ -194094,7 +194082,7 @@
    "why": "number not readable"
   }
  ],
- "_last_email": "2026-12-31 16:10",
+ "_last_email": "2027-01-01 16:40",
  "_runs": [
   {
    "already": 0,
